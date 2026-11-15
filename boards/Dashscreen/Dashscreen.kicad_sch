@@ -550,6 +550,184 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at -1.27 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "inductor choke coil reactor magnetic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -680,6 +858,312 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EVC:DTF13-6P"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 21.59 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "DTF13-6P"
+				(at 21.59 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "DTF136P"
+				(at 21.59 -89.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773962-8&DocType=Data%20Sheet&DocLang=English&PartCntxt=DTF13-6P&DocFormat=pdf"
+				(at 21.59 -189.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Body Features: Primary Product Color Black | Configuration Features: Number of Positions 6 | PCB Mount Orientation Right Angle | Number of Rows 2 | Number of Signal Positions 6 | Number of Sections 1 | Contact Features: Mating Pin Diameter .063 INCH | Contact Mating Area Plating Material Tin | Mating Pin Diameter 1.59 MM | Contact Type Pin | Contact Current Rating (Max) 13 AMP | Contact Size Size 16 | Dimensions: Profile Height from PCB 22.35 MM | Connector Width 1.07 INCH | Connector Length 1.165 INCH | PC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "22.98"
+				(at 21.59 -389.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "TE Connectivity"
+				(at 21.59 -489.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "DTF13-6P"
+				(at 21.59 -589.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "571-DTF13-6P"
+				(at 21.59 -689.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-DEUTSCH/DTF13-6P?qs=vkMqrgFpRaiVe8vzOctKAA%3D%3D"
+				(at 21.59 -789.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "DTF13-6P"
+				(at 21.59 -889.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dtf13-6p/te-connectivity"
+				(at 21.59 -989.84 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "DTF13-6P_1_1"
+				(rectangle
+					(start 5.08 7.62)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 10.16 -12.7 90)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -12.7 90)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -12.7 90)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 12.7 270)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 12.7 270)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 12.7 270)
+					(length 5.08)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "MH2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MH2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1565,6 +2049,749 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EVC:STLD40DPUR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at 26.67 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "STLD40DPUR"
+				(at 26.67 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "STLD40DPUR"
+				(at 26.67 -87.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stld40d.pdf"
+				(at 26.67 -187.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "LED Lighting Drivers White LED pwr supply large dis backlight"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1"
+				(at 26.67 -387.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Name" "STMicroelectronics"
+				(at 26.67 -487.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Manufacturer_Part_Number" "STLD40DPUR"
+				(at 26.67 -587.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "511-STLD40DPUR"
+				(at 26.67 -687.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STLD40DPUR?qs=VhEFRjs49KX9ekB8ammGtQ%3D%3D"
+				(at 26.67 -787.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "STLD40DPUR"
+				(at 26.67 -887.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/stld40dpur/stmicroelectronics?utm_currency=USD&region=nac"
+				(at 26.67 -987.3 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "STLD40DPUR_1_1"
+				(rectangle
+					(start 5.08 10.16)
+					(end 25.4 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 10.16 -17.78 90)
+					(length 5.08)
+					(name "VI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 -17.78 90)
+					(length 5.08)
+					(name "RSET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 -17.78 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 -17.78 90)
+					(length 5.08)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 20.32 15.24 270)
+					(length 5.08)
+					(name "N.C."
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 15.24 270)
+					(length 5.08)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 15.24 270)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 15.24 270)
+					(length 5.08)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 15.24 270)
+					(length 5.08)
+					(name "EP_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "EP_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "EP_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 -2.54 180)
+					(length 5.08)
+					(name "EP_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.48 0 180)
+					(length 5.08)
+					(name "EP_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EVC:STPS1L40M"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at -5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "STPS1L40M"
+				(at -5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "STPS1L40M:DIO_STPS1L40M"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/STPS1L40M_STMicroelectronics.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Diode Schottky 40 V 1A Surface Mount STmite Flat"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/STPS1L40M_STMicroelectronics.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "STMicroelectronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.15 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "STPS1L40M"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "DO-216AA STMicroelectronics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/STPS1L40M/STMicroelectronics/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "STPS1L40M_0_0"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.016) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 0.635 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 1.27) (xy 1.905 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -5210,6 +6437,260 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GNDA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GNDA"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GNDA_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GNDA_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VDDA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VDDA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VDDA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VDDA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VDDA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 193.04 73.66)
@@ -5235,6 +6716,74 @@
 		)
 		(uuid "9140082a-9135-4d90-8ff5-b42aaf20db27")
 	)
+	(rectangle
+		(start 273.05 170.18)
+		(end 316.23 198.12)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9f7d43b2-8305-4f24-b855-e7576ae0ce9b")
+	)
+	(rectangle
+		(start 273.05 133.35)
+		(end 306.07 165.1)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bfb7d1f3-83c5-4dc7-a06b-2441ba3630ad")
+	)
+	(rectangle
+		(start 214.63 129.54)
+		(end 262.89 195.58)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e096ce7d-1696-4160-b7c2-d7fbf7e2761e")
+	)
+	(rectangle
+		(start 180.34 207.01)
+		(end 294.64 264.16)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4e2a708-888a-4f54-be01-95ef9c738f69")
+	)
+	(text "Display Connector"
+		(exclude_from_sim no)
+		(at 253.746 131.318 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1b69d8ca-ff7e-4e92-88ed-0c103047c042")
+	)
+	(text "LED Drivers"
+		(exclude_from_sim no)
+		(at 287.782 209.296 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "66e2fae4-0259-4587-b083-050659ae4cd7")
+	)
 	(text "Decoupling Capacitors"
 		(exclude_from_sim no)
 		(at 278.13 29.21 0)
@@ -5254,6 +6803,32 @@
 			)
 		)
 		(uuid "90e8c5c6-f695-448a-b2f3-24d809e99bba")
+	)
+	(text "CANBUS\nConnector"
+		(exclude_from_sim no)
+		(at 311.404 172.974 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b50fd9ca-ab5a-42e6-9f8d-a6342248da28")
+	)
+	(text "Program\nHeader"
+		(exclude_from_sim no)
+		(at 302.006 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d2018395-54a6-4851-8942-ab559faefd51")
+	)
+	(junction
+		(at 270.51 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "023e29f4-9d7d-4c5d-b6ee-13b6238e30f7")
 	)
 	(junction
 		(at 191.77 54.61)
@@ -5280,6 +6855,12 @@
 		(uuid "0fcdcd17-c2a6-44d6-8ad5-5503af5b043d")
 	)
 	(junction
+		(at 236.22 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1505739e-da2d-441c-8b11-a3eda197baf0")
+	)
+	(junction
 		(at 102.87 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5304,6 +6885,12 @@
 		(uuid "26fb29d1-98f3-43b8-8bb4-dd830952c3a8")
 	)
 	(junction
+		(at 273.05 222.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "28bf69de-8cd9-45e7-ac3d-995e6e415ad2")
+	)
+	(junction
 		(at 245.11 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5314,6 +6901,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2f69111c-ec49-49b8-b01c-aca582de4cef")
+	)
+	(junction
+		(at 191.77 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f6abc4f-2c02-4a55-95df-da182b174747")
 	)
 	(junction
 		(at 245.11 62.23)
@@ -5406,6 +6999,12 @@
 		(uuid "682ae46a-a52e-49fc-8382-3e8f091d27a2")
 	)
 	(junction
+		(at 191.77 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69c51b1c-f07f-4802-bd51-344c1fe44b2c")
+	)
+	(junction
 		(at 118.11 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5430,6 +7029,18 @@
 		(uuid "7b172c47-a833-423e-bbbe-ae7486c1be78")
 	)
 	(junction
+		(at 234.95 227.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85a7ea5e-52ee-4a37-bb0e-879cb3c7e449")
+	)
+	(junction
+		(at 254 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "896a53a6-6c5d-4790-bbd0-e3acf601d0d2")
+	)
+	(junction
 		(at 49.53 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5446,6 +7057,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b261e32-d6ec-4b51-ab89-1a5536c019eb")
+	)
+	(junction
+		(at 276.86 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f79b1b1-6dc0-4ee0-a265-1bcc85a00ba7")
 	)
 	(junction
 		(at 135.89 50.8)
@@ -5472,6 +7089,24 @@
 		(uuid "bcbd4ae9-1f68-48a3-9c8f-bd07288048a2")
 	)
 	(junction
+		(at 213.36 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf1fdf57-3e72-43ac-8852-ec498892b0a7")
+	)
+	(junction
+		(at 195.58 237.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf5d0037-58da-4a10-926f-5b77ca49b371")
+	)
+	(junction
+		(at 264.16 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c15cef96-ba9e-4483-beca-365990a6df6a")
+	)
+	(junction
 		(at 115.57 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5488,6 +7123,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c838de6c-002c-465b-bd67-0c3e877e6460")
+	)
+	(junction
+		(at 267.97 214.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd3d8cbf-3d77-4562-9b9f-956d3888132f")
 	)
 	(junction
 		(at 250.19 54.61)
@@ -5538,6 +7179,18 @@
 		(uuid "ee84236b-6801-4913-9754-728f5258b565")
 	)
 	(junction
+		(at 212.09 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4b99049-6296-464c-b564-75431988f235")
+	)
+	(junction
+		(at 234.95 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f6cc90f9-406b-4322-b4be-c9e11c1caf34")
+	)
+	(junction
 		(at 238.76 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5576,12 +7229,50 @@
 		(uuid "096ff47c-b956-472d-aeb5-fc876a099542")
 	)
 	(no_connect
+		(at 294.64 196.85)
+		(uuid "2566bbb0-8a31-4d88-9d6a-f55d2419c1ee")
+	)
+	(no_connect
+		(at 294.64 171.45)
+		(uuid "2e67f551-782d-4620-881a-3e1981fb5653")
+	)
+	(no_connect
 		(at 243.84 143.51)
 		(uuid "3ede6cc8-8f97-418d-b77d-7b83a4f7bec5")
 	)
 	(no_connect
 		(at 243.84 148.59)
 		(uuid "b622ecb8-d7b4-49e7-b296-95f4562664be")
+	)
+	(wire
+		(pts
+			(xy 193.04 237.49) (xy 195.58 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "014d657a-435e-4753-bb50-bb467d3aaf15")
+	)
+	(wire
+		(pts
+			(xy 195.58 240.03) (xy 195.58 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "017cea69-e5e8-43fb-b55e-4fc9f48a547b")
+	)
+	(wire
+		(pts
+			(xy 251.46 242.57) (xy 270.51 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01b060ec-cfb3-4368-8582-693e2b6e157d")
 	)
 	(wire
 		(pts
@@ -5695,6 +7386,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 242.57) (xy 212.09 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c180947-87a6-4bec-bbb0-60249e47e218")
+	)
+	(wire
+		(pts
 			(xy 254 88.9) (xy 270.51 88.9)
 		)
 		(stroke
@@ -5715,6 +7416,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 214.63) (xy 267.97 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e646a8a-8cd7-477c-afca-6fd980fd5ec2")
+	)
+	(wire
+		(pts
 			(xy 52.07 220.98) (xy 77.47 220.98)
 		)
 		(stroke
@@ -5722,6 +7433,16 @@
 			(type default)
 		)
 		(uuid "1e770a29-dd08-4bb5-8b7a-3d12b21ac8f0")
+	)
+	(wire
+		(pts
+			(xy 254 240.03) (xy 254 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ed1fa0c-9b37-4b0e-8079-38ecec781aaa")
 	)
 	(wire
 		(pts
@@ -5785,6 +7506,26 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 227.33) (xy 234.95 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25936bc6-4c6d-4a0b-991d-44e6eb040506")
+	)
+	(wire
+		(pts
+			(xy 234.95 222.25) (xy 229.87 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27894505-7cbf-416d-88f1-d02c9d6c14a0")
+	)
+	(wire
+		(pts
 			(xy 243.84 151.13) (xy 245.11 151.13)
 		)
 		(stroke
@@ -5792,6 +7533,36 @@
 			(type default)
 		)
 		(uuid "282d4ba6-0cef-416b-a4d0-f24a15b07f75")
+	)
+	(wire
+		(pts
+			(xy 213.36 214.63) (xy 213.36 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28cd0fdd-852b-47fe-8fac-46621f6b9fb5")
+	)
+	(wire
+		(pts
+			(xy 270.51 242.57) (xy 275.59 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2add06ac-dc84-4b05-8ae4-0cb80b3f2dfd")
+	)
+	(wire
+		(pts
+			(xy 184.15 242.57) (xy 191.77 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ce50504-d456-4d53-b07b-75c85b4de3f5")
 	)
 	(wire
 		(pts
@@ -5825,6 +7596,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 250.19) (xy 191.77 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "315bdab8-1378-450f-b971-dde5632568bf")
+	)
+	(wire
+		(pts
 			(xy 191.77 41.91) (xy 198.12 41.91)
 		)
 		(stroke
@@ -5832,6 +7613,16 @@
 			(type default)
 		)
 		(uuid "335c8d22-f8f1-437f-b569-afb283107790")
+	)
+	(wire
+		(pts
+			(xy 208.28 240.03) (xy 218.44 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343825cc-08e9-41aa-ba04-1fd0bae82ec3")
 	)
 	(wire
 		(pts
@@ -5855,6 +7646,26 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 250.19) (xy 198.12 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab8861b-351e-46af-aebc-dfa7bdd02848")
+	)
+	(wire
+		(pts
+			(xy 267.97 214.63) (xy 276.86 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c92de04-25c4-4563-a8db-8cd1f900ac42")
+	)
+	(wire
+		(pts
 			(xy 118.11 236.22) (xy 118.11 237.49)
 		)
 		(stroke
@@ -5865,6 +7676,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 222.25) (xy 276.86 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43913023-ad27-4990-895c-36eeb730f212")
+	)
+	(wire
+		(pts
 			(xy 245.11 151.13) (xy 251.46 151.13)
 		)
 		(stroke
@@ -5872,6 +7693,16 @@
 			(type default)
 		)
 		(uuid "445ca704-4f17-4d88-a9dc-bf7aa6cee173")
+	)
+	(wire
+		(pts
+			(xy 213.36 237.49) (xy 218.44 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4707be03-b200-446a-b164-f5beba346b1f")
 	)
 	(wire
 		(pts
@@ -5995,6 +7826,16 @@
 	)
 	(wire
 		(pts
+			(xy 267.97 222.25) (xy 273.05 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc992ff-65a6-4e34-a53a-38720d2889da")
+	)
+	(wire
+		(pts
 			(xy 243.84 184.15) (xy 260.35 184.15)
 		)
 		(stroke
@@ -6035,6 +7876,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 237.49) (xy 251.46 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "612c0960-614a-417f-87fc-1eed481e86ff")
+	)
+	(wire
+		(pts
 			(xy 260.35 186.69) (xy 260.35 189.23)
 		)
 		(stroke
@@ -6052,6 +7903,16 @@
 			(type default)
 		)
 		(uuid "61f01478-5cee-42d8-bca8-bc21afcb0b69")
+	)
+	(wire
+		(pts
+			(xy 195.58 237.49) (xy 213.36 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62172fa0-ed3b-4269-a9de-84461f3ae85d")
 	)
 	(wire
 		(pts
@@ -6082,6 +7943,16 @@
 			(type default)
 		)
 		(uuid "668493e5-ffd4-4868-a8d5-3c04c047ce57")
+	)
+	(wire
+		(pts
+			(xy 233.68 257.81) (xy 234.95 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67232161-14bc-4d20-99ec-0d36a041be11")
 	)
 	(wire
 		(pts
@@ -6122,6 +7993,26 @@
 			(type default)
 		)
 		(uuid "78262d78-7569-4838-8a56-f7a3f284cf18")
+	)
+	(wire
+		(pts
+			(xy 251.46 240.03) (xy 254 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78f86cf9-8062-4c44-85e3-9b3eebed122c")
+	)
+	(wire
+		(pts
+			(xy 217.17 245.11) (xy 217.17 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2424d5-5372-4db5-9a60-7866321056ca")
 	)
 	(wire
 		(pts
@@ -6215,6 +8106,36 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 227.33) (xy 236.22 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "856df786-2e95-4d2e-a880-2a30d5f4b460")
+	)
+	(wire
+		(pts
+			(xy 208.28 250.19) (xy 212.09 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87edb206-c95c-44c2-a6e4-7a0c7bc02d34")
+	)
+	(wire
+		(pts
+			(xy 276.86 214.63) (xy 283.21 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "897e47fa-ee0d-4221-9bb4-52c34eae96ea")
+	)
+	(wire
+		(pts
 			(xy 245.11 41.91) (xy 250.19 41.91)
 		)
 		(stroke
@@ -6232,6 +8153,26 @@
 			(type default)
 		)
 		(uuid "8e550afc-2ab8-4fb0-8c03-4226b61e8174")
+	)
+	(wire
+		(pts
+			(xy 234.95 227.33) (xy 234.95 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933f73a6-b77a-41e3-a96c-b1d070c497aa")
+	)
+	(wire
+		(pts
+			(xy 218.44 245.11) (xy 217.17 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93fc64e7-016d-41f0-bbbb-c95849ad949a")
 	)
 	(wire
 		(pts
@@ -6285,6 +8226,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 245.11) (xy 264.16 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3726749-fa90-4f2f-aa28-4bb03091be86")
+	)
+	(wire
+		(pts
 			(xy 107.95 50.8) (xy 107.95 53.34)
 		)
 		(stroke
@@ -6292,6 +8243,16 @@
 			(type default)
 		)
 		(uuid "a5b2340f-678d-4ab8-a804-2de1070c33ad")
+	)
+	(wire
+		(pts
+			(xy 212.09 242.57) (xy 212.09 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a691f20e-bb4a-4597-859d-a3a03c7d08aa")
 	)
 	(wire
 		(pts
@@ -6345,6 +8306,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 257.81) (xy 236.22 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee75a7d-99db-4394-86ef-1b8a216814ae")
+	)
+	(wire
+		(pts
 			(xy 283.21 143.51) (xy 283.21 148.59)
 		)
 		(stroke
@@ -6352,6 +8323,16 @@
 			(type default)
 		)
 		(uuid "af90ab6a-94fd-49f9-b54a-950fa609fc78")
+	)
+	(wire
+		(pts
+			(xy 214.63 214.63) (xy 213.36 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0656cbb-eb64-4fd0-b928-645197a21126")
 	)
 	(wire
 		(pts
@@ -6372,6 +8353,16 @@
 			(type default)
 		)
 		(uuid "b281f368-bf88-4bc5-8c6b-baa76ca32c8b")
+	)
+	(wire
+		(pts
+			(xy 208.28 242.57) (xy 208.28 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b28cfd74-0812-416a-b02e-1ad4225ce181")
 	)
 	(wire
 		(pts
@@ -6475,6 +8466,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 214.63) (xy 254 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf9babd7-0ced-4de4-a618-13de5bfc3027")
+	)
+	(wire
+		(pts
 			(xy 217.17 138.43) (xy 217.17 140.97)
 		)
 		(stroke
@@ -6512,6 +8513,16 @@
 			(type default)
 		)
 		(uuid "cce9c3a4-d0a3-483a-bd9c-469935d98efb")
+	)
+	(wire
+		(pts
+			(xy 191.77 242.57) (xy 191.77 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0485f97-f4cc-4630-b469-f38b152596d2")
 	)
 	(wire
 		(pts
@@ -6605,6 +8616,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 242.57) (xy 198.12 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcd1ee98-a561-494d-b7a1-59c7fa75c0aa")
+	)
+	(wire
+		(pts
 			(xy 100.33 53.34) (xy 100.33 50.8)
 		)
 		(stroke
@@ -6612,6 +8633,26 @@
 			(type default)
 		)
 		(uuid "e0a6df98-385c-4dca-82d7-2d1f1bba9b00")
+	)
+	(wire
+		(pts
+			(xy 251.46 227.33) (xy 236.22 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e14640cb-e1e9-42ec-be9b-83214517f24d")
+	)
+	(wire
+		(pts
+			(xy 264.16 245.11) (xy 264.16 214.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6033407-3cd1-4309-a00c-ada9fbaaeeff")
 	)
 	(wire
 		(pts
@@ -6652,6 +8693,16 @@
 			(type default)
 		)
 		(uuid "ec4c23c8-1759-44e2-acae-99aafc7d157e")
+	)
+	(wire
+		(pts
+			(xy 191.77 240.03) (xy 195.58 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec7e9bc1-dbe9-4aeb-bc00-4a14dc77c37e")
 	)
 	(wire
 		(pts
@@ -6803,6 +8854,26 @@
 		)
 		(uuid "26503b35-8187-42a5-adbe-d96f479b50c6")
 	)
+	(label "LEDK"
+		(at 217.17 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2acc5877-5658-4a4b-a729-09204514b6e8")
+	)
+	(label "CANH"
+		(at 307.34 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2afabd95-8dde-42fb-a93f-25b0fa205918")
+	)
 	(label "SWCLK"
 		(at 285.75 140.97 180)
 		(effects
@@ -6822,6 +8893,16 @@
 			(justify right bottom)
 		)
 		(uuid "3e1b2a15-e18c-47d9-b661-23ffd31f80f8")
+	)
+	(label "LCD_BL_CTRL"
+		(at 275.59 242.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "417ff797-2cb4-4ce8-966d-332473516d9e")
 	)
 	(label "SWDIO"
 		(at 158.75 96.52 0)
@@ -6892,6 +8973,16 @@
 			(justify left bottom)
 		)
 		(uuid "62b9638a-18b2-4811-a1f9-7c95e495d9a0")
+	)
+	(label "CANGND"
+		(at 281.94 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6387df07-957d-4953-bfd2-d7a1a1bc80bd")
 	)
 	(label "DSI_CKN"
 		(at 77.47 81.28 180)
@@ -6973,6 +9064,16 @@
 		)
 		(uuid "89caf52d-28f2-419d-9110-6f0482dfe6fe")
 	)
+	(label "LEDA"
+		(at 283.21 214.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "987ee3fd-3047-487d-860b-369f2adf4b43")
+	)
 	(label "QSPI_BLK1_IO0"
 		(at 254 96.52 0)
 		(effects
@@ -6982,6 +9083,16 @@
 			(justify left bottom)
 		)
 		(uuid "b5676041-164d-4799-88b5-d03a3c75a72a")
+	)
+	(label "CANL"
+		(at 307.34 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd761990-ebb5-4b43-926c-b48021c35034")
 	)
 	(label "LEDA"
 		(at 243.84 146.05 0)
@@ -7143,6 +9254,172 @@
 		)
 		(uuid "ff3408ae-3369-4b62-8040-f7d5ac3c46c1")
 	)
+	(label "CAN5V"
+		(at 281.94 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ffc6bc89-daed-41b7-af12-b4b53ddb0480")
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 234.95 257.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0335ea89-08f7-4dc9-9064-5e4d6ded2eda")
+		(property "Reference" "#PWR031"
+			(at 234.95 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 234.95 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 234.95 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0229d851-6709-4316-8c62-c3f4699c9e95")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 273.05 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0c5e1c79-e563-4567-ab3b-76bdd3d18d94")
+		(property "Reference" "#PWR034"
+			(at 273.05 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 273.05 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 273.05 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 273.05 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 273.05 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb5ebeb9-4d75-4790-8d4b-cdd52833a6f7")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 233.68 111.76 0)
@@ -7216,6 +9493,263 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVC:STPS1L40M")
+		(at 259.08 214.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1106d0d1-7810-4710-a783-39e6d35ac9df")
+		(property "Reference" "D1"
+			(at 259.08 208.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "STPS1L40M"
+			(at 259.08 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "STPS1L40M:DIO_STPS1L40M"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/STPS1L40M_STMicroelectronics.pdf"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Diode Schottky 40 V 1A Surface Mount STmite Flat"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/STPS1L40M_STMicroelectronics.pdf"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "STMicroelectronics"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.15 mm"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "STPS1L40M"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "3"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "DO-216AA STMicroelectronics"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/STPS1L40M/STMicroelectronics/view-part/"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendation"
+			(at 259.08 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "62abf3d3-ec68-4871-a985-70d7022e0b7b")
+		)
+		(pin "2"
+			(uuid "679056cf-a47d-44b8-9959-41cefab5907c")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 191.77 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "119a1269-876e-41fb-aad3-3b67924d8ef2")
+		(property "Reference" "#PWR036"
+			(at 191.77 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 191.77 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FH19C20S05SH10"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 191.77 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38eb7076-c20b-485e-8879-41561a5b0e78")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -7892,6 +10426,88 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 267.97 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b8013a6-abce-4516-bd18-e30bb5efcbc5")
+		(property "Reference" "C25"
+			(at 271.78 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 271.78 219.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 268.9352 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 267.97 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 267.97 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f840ba4-8e1c-4637-82c4-de520a69e5df")
+		)
+		(pin "2"
+			(uuid "29e1b39f-2b0b-41af-82a5-94c03e6c4837")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 203.2 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -8297,6 +10913,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 198.12 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f03b35d-fbe8-426c-ac24-94092c1343ff")
+		(property "Reference" "C28"
+			(at 201.93 245.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 201.93 247.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.0852 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1279beb2-6efb-4772-8be6-320f0cb32302")
+		)
+		(pin "2"
+			(uuid "75cce8fe-063d-4dfd-a23f-fe8c83adb7b6")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 198.12 34.29 0)
 		(unit 1)
@@ -8447,6 +11145,84 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 229.87 222.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37751a70-e9fc-400f-b019-a3b5d80ef8d0")
+		(property "Reference" "#PWR030"
+			(at 229.87 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 229.87 227.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FH19C20S05SH10"
+			(at 229.87 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 229.87 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9841f7b-98b5-489a-8f44-93bb7864b38f")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -9007,6 +11783,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 307.34 186.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a9b580c-5675-4601-83f6-35e046a92d5e")
+		(property "Reference" "#PWR028"
+			(at 303.53 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 311.15 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89129731-3072-4cd8-b714-7121fe3b44ca")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 54.61 81.28 0)
 		(unit 1)
@@ -9270,6 +12125,85 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "IC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VDDA")
+		(at 193.04 237.49 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "647b584e-7830-4c6d-940b-988cc12faf91")
+		(property "Reference" "#PWR035"
+			(at 196.85 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDDA"
+			(at 189.23 237.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+			(at 193.04 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDDA\""
+			(at 193.04 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a48a1203-b4c3-4daf-a2ef-fbb9264afad6")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -9604,6 +12538,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 217.17 252.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72fefc2d-cce1-4cb9-991f-8f7b5683b29c")
+		(property "Reference" "R2"
+			(at 219.71 251.4599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4R7"
+			(at 219.71 253.9999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SON127P800X600X80-9N-D"
+			(at 215.392 252.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 217.17 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1fd6527-d1f2-4369-9137-ef1acf8d4f79")
+		)
+		(pin "2"
+			(uuid "c7eca31e-a7a0-4909-bdfe-781a3f896167")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 227.33 58.42 0)
 		(unit 1)
@@ -9680,6 +12696,274 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVC:DTF13-6P")
+		(at 294.64 196.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73affc3b-5b1e-457b-ba20-7c743f3eac0d")
+		(property "Reference" "J3"
+			(at 296.7833 171.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DTF13-6P"
+			(at 296.7833 173.99 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "DTF136P"
+			(at 384.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773962-8&DocType=Data%20Sheet&DocLang=English&PartCntxt=DTF13-6P&DocFormat=pdf"
+			(at 484.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Body Features: Primary Product Color Black | Configuration Features: Number of Positions 6 | PCB Mount Orientation Right Angle | Number of Rows 2 | Number of Signal Positions 6 | Number of Sections 1 | Contact Features: Mating Pin Diameter .063 INCH | Contact Mating Area Plating Material Tin | Mating Pin Diameter 1.59 MM | Contact Type Pin | Contact Current Rating (Max) 13 AMP | Contact Size Size 16 | Dimensions: Profile Height from PCB 22.35 MM | Connector Width 1.07 INCH | Connector Length 1.165 INCH | PC"
+			(at 294.64 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "22.98"
+			(at 684.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "TE Connectivity"
+			(at 784.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "DTF13-6P"
+			(at 884.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "571-DTF13-6P"
+			(at 984.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-DEUTSCH/DTF13-6P?qs=vkMqrgFpRaiVe8vzOctKAA%3D%3D"
+			(at 1084.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "DTF13-6P"
+			(at 1184.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dtf13-6p/te-connectivity"
+			(at 1284.48 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "6"
+			(uuid "a8f2ef12-e92a-4f5d-8512-32196c32abed")
+		)
+		(pin "5"
+			(uuid "74040304-8595-450c-9f5a-8ffe683631c3")
+		)
+		(pin "4"
+			(uuid "de5189d6-4865-4087-b02f-492a614428fe")
+		)
+		(pin "MH2"
+			(uuid "75d9501e-4bd4-4bf2-8d67-fb23677c91cd")
+		)
+		(pin "3"
+			(uuid "2944365f-7d98-42d2-9eac-c6a4248f7768")
+		)
+		(pin "2"
+			(uuid "4f4a8f8f-b99c-466e-8191-401c5f46fbbf")
+		)
+		(pin "MH1"
+			(uuid "9626b192-345f-402a-9a62-381e5180f354")
+		)
+		(pin "1"
+			(uuid "cbc31e05-9f6f-4d87-85eb-6a478861fac3")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 276.86 218.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73e0dc4e-f800-479f-9044-0948c07a8c6d")
+		(property "Reference" "C24"
+			(at 280.67 217.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 280.67 219.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 277.8252 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 276.86 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68a260e4-f5a8-4d10-a678-eec10a76af0c")
+		)
+		(pin "2"
+			(uuid "8bace14b-615a-4e1e-b047-73385d7ae574")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -9840,6 +13124,88 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 208.28 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "89692812-ec23-44c1-9b21-729186f5655f")
+		(property "Reference" "R3"
+			(at 210.82 245.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R"
+			(at 210.82 247.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SON127P800X600X80-9N-D"
+			(at 206.502 246.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 208.28 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e3d56c8-600d-4552-aa43-1302d1314786")
+		)
+		(pin "2"
+			(uuid "4d3358e3-4ec7-4d5f-a938-5fb03f99bb94")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -10910,6 +14276,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDA")
+		(at 212.09 250.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af8dc1e3-a3fa-4b52-9d51-9ef86a2b4172")
+		(property "Reference" "#PWR033"
+			(at 212.09 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 212.09 255.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 212.09 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "709984ce-3ded-4bf9-94fb-0d912c78bb1d")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 245.11 34.29 0)
 		(unit 1)
@@ -10982,6 +14426,86 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 218.44 214.63 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b07ad26b-260e-442c-8ffc-b440079cf7b9")
+		(property "Reference" "L1"
+			(at 218.44 209.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uH"
+			(at 218.44 212.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 218.44 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "32aff4c1-dd21-4e3a-8fc2-4825658b3a6e")
+		)
+		(pin "1"
+			(uuid "992d3945-955d-43ca-8ee4-106f91294cb0")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -11297,6 +14821,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 281.94 186.69 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b56c3ede-11ce-47b0-baef-873d03347c09")
+		(property "Reference" "#PWR029"
+			(at 275.59 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 278.13 186.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1be8f83a-4f8c-46ce-8857-c2030fb2dab3")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 270.51 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -11368,6 +14971,170 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 270.51 238.76 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9be41bf-5b13-44d5-b6d3-9ce389302543")
+		(property "Reference" "R4"
+			(at 273.05 237.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4K7"
+			(at 273.05 240.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "SON127P800X600X80-9N-D"
+			(at 272.288 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 270.51 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9383266-8d45-4808-a19e-be3381220884")
+		)
+		(pin "2"
+			(uuid "7ffef1e9-566e-4249-baf2-49c9b6c1f2cc")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bea38f80-f6f9-442f-8d86-1b14ea292d69")
+		(property "Reference" "C26"
+			(at 187.96 245.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 187.96 247.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.1152 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 184.15 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d1d6b07-910c-45d3-9a7a-dfeba9849748")
+		)
+		(pin "2"
+			(uuid "d5e4e160-eebe-42a8-bab2-7a989f1aae1f")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -11684,6 +15451,88 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 191.77 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d07c99c5-d145-4c25-8a67-d41bb75b0804")
+		(property "Reference" "C27"
+			(at 195.58 245.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nF"
+			(at 195.58 247.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 192.7352 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 191.77 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 191.77 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "315aeddb-6a22-4f9b-9199-6492548ad696")
+		)
+		(pin "1"
+			(uuid "fd5c73ba-8490-4416-b492-a484bb8207e4")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -12165,6 +16014,285 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EVC:STLD40DPUR")
+		(at 236.22 227.33 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4d224dc-2df8-4560-8e39-9aefe7a2a1a2")
+		(property "Reference" "IC2"
+			(at 239.3381 227.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "STLD40DPUR"
+			(at 239.3381 229.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "STLD40DPUR"
+			(at 148.92 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stld40d.pdf"
+			(at 48.92 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "LED Lighting Drivers White LED pwr supply large dis backlight"
+			(at 236.22 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1"
+			(at -151.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "STMicroelectronics"
+			(at -251.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "STLD40DPUR"
+			(at -351.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "511-STLD40DPUR"
+			(at -451.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STLD40DPUR?qs=VhEFRjs49KX9ekB8ammGtQ%3D%3D"
+			(at -551.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "STLD40DPUR"
+			(at -651.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/stld40dpur/stmicroelectronics?utm_currency=USD&region=nac"
+			(at -751.08 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "5ef56503-0761-4477-9ff9-616f63c8e710")
+		)
+		(pin "2"
+			(uuid "f2222d60-c04d-4adf-bf60-17567007a585")
+		)
+		(pin "3"
+			(uuid "de08a43f-610e-4eb3-96c4-27b704b10a5c")
+		)
+		(pin "4"
+			(uuid "b347648c-b997-47dd-a195-f6b3ff6ff77a")
+		)
+		(pin "9"
+			(uuid "f784fae0-a3b5-4b75-b993-24235210ffb4")
+		)
+		(pin "10"
+			(uuid "8db02684-8ece-4458-b174-28aedd5ade7e")
+		)
+		(pin "11"
+			(uuid "06d2f046-f99a-49b7-a31f-c70b6ce56f7c")
+		)
+		(pin "12"
+			(uuid "c0d0c695-40aa-4e90-a1be-f36b6c5001a2")
+		)
+		(pin "13"
+			(uuid "6a6cdc2a-81b7-4f90-934b-08099310580d")
+		)
+		(pin "6"
+			(uuid "38cdf259-54b4-44ae-9083-1b1535847f66")
+		)
+		(pin "8"
+			(uuid "13105153-1404-450c-81f8-581796f4b1d8")
+		)
+		(pin "7"
+			(uuid "52a28919-70c2-46cf-99c3-1711e7fa1641")
+		)
+		(pin "5"
+			(uuid "8ea2887b-81d4-4243-a355-fc4f3087af87")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "IC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDA")
+		(at 217.17 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6c76068-2394-4ef5-9a3a-d52f944ae765")
+		(property "Reference" "#PWR032"
+			(at 217.17 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDA"
+			(at 217.17 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FH19C20S05SH10"
+			(at 217.17 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 217.17 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDA\" , analog ground"
+			(at 217.17 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c1f833e-6da7-4ce0-811a-3ec2fb2b227d")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
