@@ -2910,7 +2910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03bdf864-3e7f-4a1d-8d9a-707b544b4e7e")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR075"
 			(at 186.69 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2970,7 +2970,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR061")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -2988,7 +2988,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09a48993-f1d7-4c36-9e2f-1876499ae1c1")
-		(property "Reference" "D2"
+		(property "Reference" "D8"
 			(at 203.5175 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3049,7 +3049,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "D2")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -3068,7 +3068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "12d67fef-8029-462e-8566-ddb7e84a77e2")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR076"
 			(at 220.98 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3127,7 +3127,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR0177")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -3165,7 +3165,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DWV0008A"
+		(property "Footprint" ""
 			(at 88.9 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3245,7 +3245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3761c6bf-7f72-4465-b8d0-97f76e1eb760")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 219.71 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3327,7 +3327,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -3344,7 +3344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d977215-7790-4cba-84f3-98d12fdf05dd")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR071"
 			(at 54.61 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3405,7 +3405,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR013")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -3445,7 +3445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CONN8_2-908LF_AMP"
+		(property "Footprint" ""
 			(at 86.36 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3524,7 +3524,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "782ae04b-4240-4377-9828-12622bd49a1d")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG01"
 			(at 187.325 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3585,7 +3585,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#FLG04")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -3602,7 +3602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e720d7d-95f5-433d-9f19-22708c246e07")
-		(property "Reference" "C3"
+		(property "Reference" "C38"
 			(at 48.006 56.388 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3666,7 +3666,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "C3")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -3684,7 +3684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5e45110-10f4-498d-ab02-ddc2a5d56421")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR073"
 			(at 68.58 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3744,7 +3744,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR08")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -3762,7 +3762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f056a5b4-c42a-43ab-a44a-eb69dd042c0d")
-		(property "Reference" "R17"
+		(property "Reference" "R56"
 			(at 209.55 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3823,7 +3823,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "R17")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -3840,7 +3840,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0cb2a54-0832-4c39-9617-5048e84f18b9")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR074"
 			(at 80.01 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3901,7 +3901,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR09")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -3918,7 +3918,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa1db5bd-2464-43e6-916c-e53594d3dafd")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR072"
 			(at 68.58 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3979,7 +3979,7 @@
 		(instances
 			(project "EVC Dashboard V2"
 				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/72b4ce4a-b1c7-4d06-b603-11de841c74d6"
-					(reference "#PWR014")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
