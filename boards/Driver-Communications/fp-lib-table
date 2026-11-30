@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LM4808M") (type "KiCad") (uri "C:/Users/mattw/Downloads/LM4808M") (options "") (descr ""))
+	(lib (name "STX-3000") (type "KiCad") (uri "C:/Users/mattw/Downloads/STX-3000") (options "") (descr ""))
+	(lib (name "EVC Standard CAN Connector") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/EVC Standard CAN Connector.pretty") (options "") (descr ""))
+)
