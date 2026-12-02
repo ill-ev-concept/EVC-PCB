@@ -2194,7 +2194,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 100.0252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2534,7 +2534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 196.85 104.648 90)
 			(hide yes)
 			(show_name no)
@@ -2813,7 +2813,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 164.592 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -2985,7 +2985,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 164.592 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -3071,7 +3071,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Converter_DCDC:KC_3_ADI"
 			(at 33.02 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3354,7 +3354,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 164.592 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -3442,7 +3442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.7252 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3615,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 260.0452 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3785,7 +3785,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "OvervoltageProtection:TSOT-23_TS8"
 			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
