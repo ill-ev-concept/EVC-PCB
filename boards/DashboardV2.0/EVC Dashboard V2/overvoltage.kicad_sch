@@ -2052,7 +2052,7 @@
 		)
 		(uuid "fdde82a3-99e4-49e9-9cfe-e05da93cc3f9")
 	)
-	(global_label "UNLIMIT_+5V"
+	(global_label "5V_CAN"
 		(shape input)
 		(at 156.21 41.91 180)
 		(fields_autoplaced yes)
@@ -2062,9 +2062,9 @@
 			)
 			(justify right)
 		)
-		(uuid "44ed40ef-4040-497d-9ccc-51608af6f47d")
+		(uuid "01ea4975-1900-4988-a798-ff695efa8ed9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 141.069 41.91 0)
+			(at 146.27 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3132,7 +3132,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 121.92 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3443,7 +3443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "STLINK-V3MODS:MODULE_STLINK-V3MODS"
+		(property "Footprint" "STLINK:MODULE_STLINK-V3MODS"
 			(at 255.27 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3885,7 +3885,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4282,7 +4282,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
 			(at 118.11 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4362,7 +4362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "STLINK-V3MODS:MODULE_STLINK-V3MODS"
+		(property "Footprint" "STLINK:MODULE_STLINK-V3MODS"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)

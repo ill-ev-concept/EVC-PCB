@@ -2628,7 +2628,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "DTF136P"
+		(property "Footprint" "Connector_TE-Connectivity:TE_DTF13-6P"
 			(at 239.7 101.6 0)
 			(hide yes)
 			(show_name no)
