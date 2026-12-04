@@ -28,6 +28,7 @@ Digikey Cart(enough for 2 boards with some tolerance in the number of passives):
 - Add more test points in general
 - Do research into expanding the BALFHB into actual inductors and capacitors to make soldering the board less annoying
 - Add a sort of "Faraday Cage" around the MCU, crystal, and RF matching network, kind of like the one on the NUCLEO-WL55JC1 (pictured below)
+- Swap out the MCP2515 for a CAN controller that supports FD CAN
 
 <img width="480" height="480" alt="image" src="https://github.com/user-attachments/assets/b484c5b9-40d2-42f3-a72d-b28ce1e379a4" />
 
