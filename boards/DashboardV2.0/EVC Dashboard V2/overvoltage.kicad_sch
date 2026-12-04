@@ -3071,7 +3071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:KC_3_ADI"
+		(property "Footprint" "Overvoltage Protection:ADP3338AKCZ_3_ADI"
 			(at 33.02 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3785,7 +3785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "OvervoltageProtection:TSOT-23_TS8"
+		(property "Footprint" "Overvoltage Protection:LTC4365CTS8TRPBF"
 			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)

@@ -3128,7 +3128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:Encoder (PEC12R-4222F-S0024)"
+		(property "Footprint" "Switches:XDCR_PEC12R-4222F-S0024"
 			(at 186.69 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -6524,7 +6524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:Encoder (PEC12R-4222F-S0024)"
+		(property "Footprint" "Switches:XDCR_PEC12R-4222F-S0024"
 			(at 80.01 127 0)
 			(hide yes)
 			(show_name no)

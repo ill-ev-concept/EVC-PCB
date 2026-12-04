@@ -15,4 +15,6 @@
 	(lib (name "ERNI THD") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/ERNI THD.pretty") (options "") (descr ""))
 	(lib (name "Miscellaneous SMD") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/Miscellaneous SMD.pretty") (options "") (descr ""))
 	(lib (name "Miscellaneous THD") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/Miscellaneous THD.pretty") (options "") (descr ""))
+	(lib (name "Switches") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/Switches.pretty") (options "") (descr ""))
+	(lib (name "Overvoltage Protection") (type "KiCad") (uri "${EVC_FOOTPRINT_DIR}/Overvoltage Protection.pretty") (options "") (descr ""))
 )

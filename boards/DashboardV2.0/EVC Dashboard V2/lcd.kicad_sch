@@ -6635,7 +6635,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "62684-402100ALF:AMPHENOL_62684-402100ALF"
+		(property "Footprint" "AMPHENOL SMD:AMPHENOL_62684-402100ALF"
 			(at 160.02 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8410,7 +8410,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:DFN-10_DD_LIT"
+		(property "Footprint" "LED Drivers:LTC3454EDD_TRPBF"
 			(at 39.37 113.03 0)
 			(hide yes)
 			(show_name no)
