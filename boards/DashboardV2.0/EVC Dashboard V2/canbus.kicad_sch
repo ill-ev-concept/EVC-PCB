@@ -777,29 +777,29 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 21.59 12.7 0)
+			(property "Reference" "J6"
+				(at 25.4 -2.1433 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify right)
 				)
 			)
 			(property "Value" "DTF13-6P"
-				(at 21.59 10.16 0)
+				(at 22.86 -2.1433 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
+					(justify right)
 				)
 			)
-			(property "Footprint" "DTF136P"
+			(property "Footprint" "CAN Isolators & Trancievers:TE_DTF13-6P"
 				(at 21.59 -89.84 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1031,42 +1031,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "MH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 0 180)
-					(length 5.08)
-					(name "MH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MH2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1719,19 +1683,21 @@
 		)
 		(uuid "3a44c746-e479-48fd-8092-6665d46a2b46")
 	)
+	(text "12/04 removed MH pins in symbol so that pins match footprint"
+		(exclude_from_sim no)
+		(at 156.21 128.524 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5d04363e-9111-4d3c-8441-a840b7d4369d")
+	)
 	(junction
 		(at 171.45 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab09f1a2-a2ed-4d41-b5e7-6d87ccd872a9")
-	)
-	(no_connect
-		(at 149.86 97.79)
-		(uuid "9699d426-d56c-4ff2-be8a-813298d56a68")
-	)
-	(no_connect
-		(at 149.86 123.19)
-		(uuid "cd6d8840-ee00-4029-8cec-c5aa3bfb813c")
 	)
 	(wire
 		(pts
@@ -2824,12 +2790,6 @@
 		)
 		(pin "2"
 			(uuid "e35439e1-dd2e-48c1-9a20-bd5450ad2fea")
-		)
-		(pin "MH1"
-			(uuid "dfcf39c5-f486-47ed-b27c-bc71456e3a87")
-		)
-		(pin "MH2"
-			(uuid "bd14e7d4-7f91-49ac-8d40-358fdb08505e")
 		)
 		(instances
 			(project "EVC Dashboard V2"

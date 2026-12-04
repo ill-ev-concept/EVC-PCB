@@ -2281,6 +2281,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 76.2) (xy 38.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34b9bb1f-888b-431c-a654-90d138ad3c9b")
+	)
+	(wire
+		(pts
 			(xy 147.32 110.49) (xy 147.32 113.03)
 		)
 		(stroke
@@ -2371,7 +2381,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 80.01) (xy 48.26 86.36)
+			(xy 48.26 76.2) (xy 48.26 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2551,7 +2561,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 80.01) (xy 58.42 86.36)
+			(xy 58.42 76.2) (xy 58.42 86.36)
 		)
 		(stroke
 			(width 0)
@@ -6186,7 +6196,7 @@
 		(uuid "05126fe3-ab12-4418-aa82-fa0078ff1d09")
 	)
 	(label "IM1"
-		(at 48.26 72.39 90)
+		(at 48.26 76.2 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6206,7 +6216,7 @@
 		(uuid "4b7cdf19-a60e-45ae-9135-1e0222928e72")
 	)
 	(label "IM0"
-		(at 38.1 72.39 90)
+		(at 38.1 76.2 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6216,7 +6226,7 @@
 		(uuid "7caa3261-3064-4dcf-a8b4-212ccc1bcea3")
 	)
 	(label "IM2"
-		(at 58.42 72.39 90)
+		(at 58.42 76.2 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7283,88 +7293,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 48.26 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "57a67a6d-24ed-47aa-91d0-a09b6c8dd0fa")
-		(property "Reference" "R60"
-			(at 50.8 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 50.8 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 46.482 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 48.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 48.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cdca107e-214d-4d62-a72e-ee8ea99df698")
-		)
-		(pin "2"
-			(uuid "dc930ca0-0926-4d9b-8f57-f5fb25bcf543")
-		)
-		(instances
-			(project "EVC Dashboard V2"
-				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/3ee3826b-6fc5-49c7-b040-60fa39243ad2"
-					(reference "R60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 39.37 113.03 0)
 		(unit 1)
@@ -7962,170 +7890,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 58.42 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b15eaa56-ea83-4ed1-a343-38954a7ee50c")
-		(property "Reference" "R61"
-			(at 60.96 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 60.96 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 56.642 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 58.42 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6d63c657-ebb7-45ad-aa47-0fff1b007477")
-		)
-		(pin "2"
-			(uuid "c23ff81b-8ef2-4f85-a422-15c054affd0f")
-		)
-		(instances
-			(project "EVC Dashboard V2"
-				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/3ee3826b-6fc5-49c7-b040-60fa39243ad2"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 38.1 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ba88978f-7886-410e-9313-377080f69cdc")
-		(property "Reference" "R59"
-			(at 40.64 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 40.64 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 36.322 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 38.1 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 38.1 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81dfe446-6721-4576-ab4a-6fb81bfe40c7")
-		)
-		(pin "2"
-			(uuid "0b421705-4bfd-49da-94a6-caa8c93171ae")
-		)
-		(instances
-			(project "EVC Dashboard V2"
-				(path "/ede78d5d-1d5c-4e8d-a13e-c039265851a9/3ee3826b-6fc5-49c7-b040-60fa39243ad2"
-					(reference "R59")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 19.05 125.73 0)
 		(unit 1)
@@ -8525,7 +8289,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 22.86 116.332 90)
 			(hide yes)
 			(show_name no)
