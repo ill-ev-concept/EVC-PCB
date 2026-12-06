@@ -264,46 +264,36 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:AMS1117-3.3"
+		(symbol "Regulators:TC1108-3.3VDBTR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -3.81 3.175 0)
+			(property "Reference" "IC"
+				(at 26.67 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Value" "AMS1117-3.3"
-				(at 0 3.175 0)
+			(property "Value" "TC1108-3.3VDBTR"
+				(at 26.67 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-				(at 2.54 -6.35 0)
+			(property "Footprint" "SOT230P700X180-4N"
+				(at 26.67 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -311,9 +301,22 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21357C.pdf"
+				(at 26.67 -194.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "Microchip TC1108-3.3VDBTR, LDO Voltage Regulator, 300mA, 3.3 V +/-0.5%, 2.7  6 Vin, 3-Pin SOT-223"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -324,8 +327,8 @@
 					)
 				)
 			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
-				(at 0 0 0)
+			(property "Height" "1.8"
+				(at 26.67 -394.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -333,10 +336,11 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(property "ki_fp_filters" "SOT?223*TabPin2*"
-				(at 0 0 0)
+			(property "Manufacturer_Name" "Microchip"
+				(at 26.67 -494.92 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -344,12 +348,73 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
-			(symbol "AMS1117-3.3_0_1"
+			(property "Manufacturer_Part_Number" "TC1108-3.3VDBTR"
+				(at 26.67 -594.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Part Number" "579-TC1108-3.3VDBTR"
+				(at 26.67 -694.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/TC1108-3.3VDBTR?qs=AIv3GLl6KMNgHSi6BcHPMA%3D%3D"
+				(at 26.67 -794.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Part Number" "TC1108-3.3VDBTR"
+				(at 26.67 -894.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tc1108-3.3vdbtr/microchip-technology?region=nac"
+				(at 26.67 -994.92 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(symbol "TC1108-3.3VDBTR_1_1"
 				(rectangle
-					(start -5.08 -5.08)
-					(end 5.08 1.905)
+					(start 5.08 2.54)
+					(end 20.32 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -358,12 +423,10 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "AMS1117-3.3_1_1"
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "VIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -378,10 +441,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name "VO"
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "GND_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -396,10 +459,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "VI"
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "VOUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -407,6 +470,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "GND_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -835,325 +916,95 @@
 		)
 		(uuid "fa3f6a93-bafe-4bdb-8c0e-30a0fc9582b2")
 	)
-	(junction
-		(at 217.17 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b405e95-9fa1-4326-afa9-c906547ea098")
-	)
-	(junction
-		(at 193.04 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "75f3780d-cb72-491f-84c2-e3e09e650401")
-	)
-	(junction
-		(at 234.95 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "80c26967-f886-4704-933e-83489604d9e1")
-	)
-	(junction
-		(at 201.93 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0714007-3eca-4af8-b3ba-369a0153fe9a")
-	)
-	(junction
-		(at 226.06 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d2897463-83a9-4214-8fd1-6340bc489e6d")
-	)
-	(junction
-		(at 226.06 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "df602c51-a019-4920-9a31-26bc4d93bcd8")
-	)
-	(junction
-		(at 201.93 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e45e5d03-e220-4cca-9d65-c929c2c358f4")
-	)
 	(wire
 		(pts
-			(xy 226.06 104.14) (xy 226.06 107.95)
+			(xy 201.93 105.41) (xy 201.93 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1db9151d-5bba-4251-99bc-dba65cbfa668")
+		(uuid "08e43a72-a096-4f3d-a75a-f26bbc680538")
 	)
 	(wire
 		(pts
-			(xy 193.04 115.57) (xy 193.04 116.84)
+			(xy 214.63 101.6) (xy 209.55 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "21ef3e5e-2713-4fa8-b554-17b1eaa24b6f")
+		(uuid "198614ca-8f71-4776-b86b-0cd70530c8ab")
 	)
 	(wire
 		(pts
-			(xy 201.93 104.14) (xy 201.93 107.95)
+			(xy 240.03 101.6) (xy 242.57 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2672dc84-b150-4404-974c-00dae5e76536")
+		(uuid "30e1612b-a4d4-4dde-a685-4ee82651bf45")
 	)
 	(wire
 		(pts
-			(xy 217.17 116.84) (xy 226.06 116.84)
+			(xy 214.63 104.14) (xy 209.55 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "279df78a-e5df-4153-b158-44ddf59cb359")
+		(uuid "441f3e9c-a4c4-41cf-8202-5139e23d5ff9")
 	)
 	(wire
 		(pts
-			(xy 234.95 104.14) (xy 234.95 107.95)
+			(xy 201.93 106.68) (xy 214.63 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "40875e29-b019-48b4-b43a-1758e1bb6703")
+		(uuid "9513e55f-ec4b-413c-a33a-2fa8e7169431")
 	)
 	(wire
 		(pts
-			(xy 217.17 119.38) (xy 217.17 116.84)
+			(xy 242.57 101.6) (xy 242.57 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43d4d560-56e2-4ff2-9487-9ca36e3b0c09")
+		(uuid "a3cbceab-5876-4e94-80b4-a5dd588d3be4")
 	)
 	(wire
 		(pts
-			(xy 193.04 104.14) (xy 193.04 107.95)
+			(xy 209.55 101.6) (xy 209.55 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4528debd-bdea-4b38-b8ab-e9f386a5b440")
+		(uuid "a79d6e79-e12f-47b2-97e2-1f26543065f6")
 	)
 	(wire
 		(pts
-			(xy 234.95 104.14) (xy 226.06 104.14)
+			(xy 209.55 104.14) (xy 209.55 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "46f0e0d3-1cc9-4049-ac81-255f85b6dfad")
+		(uuid "ec17164c-2041-4515-8af4-633938d1a58a")
 	)
 	(wire
 		(pts
-			(xy 193.04 116.84) (xy 201.93 116.84)
+			(xy 201.93 96.52) (xy 201.93 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4abf7897-4e41-4be0-8f3b-3bc5ac740a63")
-	)
-	(wire
-		(pts
-			(xy 193.04 104.14) (xy 193.04 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d1a9ca7-24a2-4806-9173-7ace5be4cc5d")
-	)
-	(wire
-		(pts
-			(xy 201.93 115.57) (xy 201.93 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e4a5bb-2354-4700-9c7c-f5a109f220dd")
-	)
-	(wire
-		(pts
-			(xy 217.17 116.84) (xy 217.17 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "969e189b-88c5-4446-b488-7eacf1384acd")
-	)
-	(wire
-		(pts
-			(xy 226.06 104.14) (xy 224.79 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c26f433-704e-4d13-90e1-5507136a3c26")
-	)
-	(wire
-		(pts
-			(xy 234.95 115.57) (xy 234.95 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b5e29261-6dc4-49c2-b00c-c7d7eabcf4d4")
-	)
-	(wire
-		(pts
-			(xy 226.06 116.84) (xy 234.95 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9f0c30d-b455-447e-86a4-d079c70fa18d")
-	)
-	(wire
-		(pts
-			(xy 209.55 104.14) (xy 201.93 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be791960-30ca-433e-b650-8cfc0ac631cc")
-	)
-	(wire
-		(pts
-			(xy 201.93 116.84) (xy 217.17 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c23aee0b-0316-41ce-84b9-a3a7fe065be4")
-	)
-	(wire
-		(pts
-			(xy 234.95 104.14) (xy 234.95 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c66ca0f6-cce1-4191-bfb2-3f3dfe7bfa0a")
-	)
-	(wire
-		(pts
-			(xy 201.93 104.14) (xy 193.04 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e13ae671-5430-432e-b92e-012b19e4935e")
-	)
-	(wire
-		(pts
-			(xy 226.06 115.57) (xy 226.06 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1bd5def-9b86-4086-a71c-61cc0228833f")
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 193.04 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08f07e1f-68a4-4fea-ae47-7316b83b9fac")
-		(property "Reference" "#PWR01"
-			(at 193.04 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 193.04 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 193.04 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bbb4803b-a607-4b10-b569-ad47306d7dd9")
-		)
-		(instances
-			(project "screenless-dashboard"
-				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "eff68867-f663-419b-9ab9-3ad84ea3bf27")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -1232,8 +1083,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 217.17 119.38 0)
+		(lib_id "power:+3.3V")
+		(at 201.93 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1242,9 +1093,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "306beeb3-04a9-4162-9b0c-51775a420d1d")
-		(property "Reference" "#PWR02"
-			(at 217.17 125.73 0)
+		(uuid "538433a1-c588-474a-bb92-e015690ff8d1")
+		(property "Reference" "#PWR043"
+			(at 201.93 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1254,8 +1105,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 217.17 124.46 0)
+		(property "Value" "+3.3V"
+			(at 201.93 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1116,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 119.38 0)
+			(at 201.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1276,7 +1127,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 119.38 0)
+			(at 201.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1286,8 +1137,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 119.38 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 201.93 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1298,20 +1149,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3ce04f7-93a5-4db4-b14a-4f6e9c6638b2")
+			(uuid "fcc58868-c0de-42a8-ab9b-ad1990b2144e")
 		)
 		(instances
 			(project "screenless-dashboard"
 				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "#PWR02")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 217.17 104.14 0)
+		(lib_id "Regulators:TC1108-3.3VDBTR")
+		(at 214.63 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1320,9 +1171,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "509b5473-8bff-41e4-a6f2-569dfa492daf")
-		(property "Reference" "U1"
-			(at 217.17 97.79 0)
+		(uuid "681fb392-e2ca-4203-a998-3e0d236ef4fc")
+		(property "Reference" "IC1"
+			(at 227.33 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1331,8 +1182,8 @@
 				)
 			)
 		)
-		(property "Value" "AMS1117-3.3"
-			(at 217.17 100.33 0)
+		(property "Value" "TC1108-3.3VDBTR"
+			(at 227.33 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1341,8 +1192,32 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 217.17 99.06 0)
+		(property "Footprint" "SOT230P700X180-4N"
+			(at 241.3 196.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/21357C.pdf"
+			(at 241.3 296.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Microchip TC1108-3.3VDBTR, LDO Voltage Regulator, 300mA, 3.3 V +/-0.5%, 2.7  6 Vin, 3-Pin SOT-223"
+			(at 214.63 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1352,8 +1227,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 219.71 110.49 0)
+		(property "Height" "1.8"
+			(at 241.3 496.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1361,10 +1236,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-			(at 217.17 104.14 0)
+		(property "Manufacturer_Name" "Microchip"
+			(at 241.3 596.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1372,21 +1248,85 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left top)
 			)
 		)
-		(pin "2"
-			(uuid "184dd2f3-fd2b-477e-ae2e-65725cc13cff")
+		(property "Manufacturer_Part_Number" "TC1108-3.3VDBTR"
+			(at 241.3 696.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
 		)
-		(pin "1"
-			(uuid "fecee277-8fbc-4b38-9a29-7ca58fa903e9")
+		(property "Mouser Part Number" "579-TC1108-3.3VDBTR"
+			(at 241.3 796.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/TC1108-3.3VDBTR?qs=AIv3GLl6KMNgHSi6BcHPMA%3D%3D"
+			(at 241.3 896.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "TC1108-3.3VDBTR"
+			(at 241.3 996.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tc1108-3.3vdbtr/microchip-technology?region=nac"
+			(at 241.3 1096.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "4"
+			(uuid "3eb1a9ee-49cb-47cc-9862-61f013007a88")
 		)
 		(pin "3"
-			(uuid "0eab9581-f2ac-4281-bcb4-83548b79263c")
+			(uuid "569ab086-85cf-4ba7-bacf-274e3ea9d756")
+		)
+		(pin "1"
+			(uuid "2cdeb5af-51dc-44d4-b506-09551a83e417")
+		)
+		(pin "2"
+			(uuid "5340481d-431a-4c57-a4f8-7cbfe5fd9687")
 		)
 		(instances
 			(project "screenless-dashboard"
 				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "U1")
+					(reference "IC1")
 					(unit 1)
 				)
 			)
@@ -1463,252 +1403,6 @@
 			(project "screenless-dashboard"
 				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
 					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 201.93 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "85f1b6ae-782e-4c1b-88fd-a2f127860f6e")
-		(property "Reference" "C2"
-			(at 205.74 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 205.74 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 202.8952 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 201.93 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8933df0a-da03-412b-a6cf-4f38ad7e0be4")
-		)
-		(pin "1"
-			(uuid "23abff44-8da2-486d-9514-2f0873270748")
-		)
-		(instances
-			(project "screenless-dashboard"
-				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 193.04 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a538d93-0e42-4b71-b507-b2ca31284727")
-		(property "Reference" "C1"
-			(at 196.85 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 196.85 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 194.0052 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 193.04 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 193.04 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6ba85b66-266b-4ea1-a69f-3e2ac3c9a387")
-		)
-		(pin "1"
-			(uuid "fbf19991-a5f0-4f83-83a9-91e7b25d4fe0")
-		)
-		(instances
-			(project "screenless-dashboard"
-				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 234.95 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a337eb3a-845a-4e92-8c87-909547e8d485")
-		(property "Reference" "C4"
-			(at 238.76 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 238.76 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 235.9152 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 234.95 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0987ce6d-344a-425c-b758-75a1731f9557")
-		)
-		(pin "1"
-			(uuid "b3912065-fdf4-42a8-a6b5-af72df1de78e")
-		)
-		(instances
-			(project "screenless-dashboard"
-				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -1867,8 +1561,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 234.95 101.6 0)
+		(lib_id "power:GND")
+		(at 242.57 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1877,9 +1571,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e92bf90e-2d7b-4431-81b7-78960f7f972f")
-		(property "Reference" "#PWR03"
-			(at 234.95 105.41 0)
+		(uuid "c5911fec-86b7-4938-b69a-fc09a9d91a38")
+		(property "Reference" "#PWR042"
+			(at 242.57 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1889,8 +1583,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 234.95 96.52 0)
+		(property "Value" "GND"
+			(at 242.57 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1900,7 +1594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 234.95 101.6 0)
+			(at 242.57 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1911,7 +1605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 101.6 0)
+			(at 242.57 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1921,8 +1615,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 234.95 101.6 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 242.57 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1933,20 +1627,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "1e83299b-69be-4d5b-8efa-a16948479f98")
+			(uuid "d757e534-55a7-4d0e-a5ca-937166291b6e")
 		)
 		(instances
 			(project "screenless-dashboard"
 				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "#PWR03")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 226.06 111.76 0)
+		(lib_id "power:+5V")
+		(at 209.55 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1955,31 +1649,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f5b0792c-ce7d-4678-85db-2b611a9b3ff8")
-		(property "Reference" "C3"
-			(at 229.87 110.4899 0)
+		(uuid "f1ba7cb8-6535-4379-8648-ac7098a65726")
+		(property "Reference" "#PWR040"
+			(at 209.55 102.87 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "C"
-			(at 229.87 113.0299 0)
+		(property "Value" "+5V"
+			(at 209.55 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 227.0252 115.57 0)
+		(property "Footprint" ""
+			(at 209.55 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1990,7 +1683,163 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 111.76 0)
+			(at 209.55 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 209.55 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "700ba6a6-dde9-459a-a6aa-9831fb894db8")
+		)
+		(instances
+			(project "screenless-dashboard"
+				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 209.55 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5c14402-bcd5-4e18-a26f-372a62210ed7")
+		(property "Reference" "#PWR041"
+			(at 209.55 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 209.55 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 209.55 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78acfa73-b537-45b7-a6d3-1f3c785ac0b5")
+		)
+		(instances
+			(project "screenless-dashboard"
+				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 201.93 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fea6dd90-aafb-4d39-b4d7-58a6028f9af7")
+		(property "Reference" "C22"
+			(at 195.58 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 195.58 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SOT230P700X180-4N"
+			(at 202.8952 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2001,7 +1850,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 226.06 111.76 0)
+			(at 201.93 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2012,15 +1861,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "4379394d-123a-46a4-913d-4eadec64cfb0")
+			(uuid "37fb09e8-03d3-477a-9d94-86bf5c04a16a")
 		)
 		(pin "1"
-			(uuid "a742e5c4-446b-4ae4-a3b5-a0e7bce99cbf")
+			(uuid "be44d80c-c565-4dd7-be70-3bf79544a627")
 		)
 		(instances
 			(project "screenless-dashboard"
 				(path "/d910187f-4507-4b88-8211-f1a45fa01caf"
-					(reference "C3")
+					(reference "C22")
 					(unit 1)
 				)
 			)

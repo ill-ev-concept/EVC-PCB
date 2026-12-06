@@ -2003,77 +2003,38 @@
 		)
 		(uuid "b046955f-452c-47a4-8bae-92e64e46a02f")
 	)
-	(global_label "CAN_TX"
-		(shape input)
-		(at 140.97 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "09452bee-551b-4c92-8b82-bea4937d8eed")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.151 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_CAN"
+	(hierarchical_label "LED_CAN"
 		(shape input)
 		(at 142.24 58.42 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "e834a9c3-2908-419a-bb72-740500edfdc9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.151 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "4318d014-fc8f-49f5-9a68-669e4f1997ae")
 	)
-	(global_label "CAN_RX"
+	(hierarchical_label "CAN_TX"
+		(shape input)
+		(at 140.97 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48d5bf88-9335-4186-95bd-a43db7513b90")
+	)
+	(hierarchical_label "CAN_RX"
 		(shape input)
 		(at 140.97 91.44 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "eeb5e542-d720-446e-a3cd-ced67aca2e3e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.8486 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "e6b36dd7-fe50-40f4-9538-d9b749d2229b")
 	)
 	(symbol
 		(lib_id "Connector:RJ45")

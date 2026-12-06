@@ -1815,293 +1815,137 @@
 		)
 		(uuid "e7007587-b8a6-464e-b03f-7c92a4a084c8")
 	)
-	(global_label "WIPER_OFF"
-		(shape input)
-		(at 55.88 30.48 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1ce9bab0-a95e-4a45-8289-4e2f7c4d2607")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.0857 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_LEFT"
-		(shape input)
-		(at 83.82 163.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2c57f3a9-82ba-47a1-91de-43ddebcdabdf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.4532 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "WIPER_MID"
-		(shape input)
-		(at 55.88 35.56 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3916476d-a857-4a18-88d5-372b0aca8067")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 68.9042 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "INDIC_LEFT"
-		(shape input)
-		(at 39.37 156.21 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "48077b32-f403-4db7-a8b2-d5d92c75768d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 26.1038 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_RIGHT"
-		(shape input)
-		(at 83.82 176.53 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4fc44cbf-db57-49cf-9292-4f9a6be322e6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.6628 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "WIPER_LOW"
-		(shape input)
-		(at 55.88 33.02 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5598fc91-e82f-40cc-88e7-2e98ac542b5e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 69.388 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "INDIC_HAZARD"
-		(shape input)
-		(at 39.37 181.61 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "63c3fad6-c5fe-488d-8124-c944ef80c8d1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.0799 181.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "HORN"
-		(shape input)
-		(at 35.56 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7b05d881-dee0-4a54-b936-0e8ba5227499")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.3133 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DEADMAN"
-		(shape input)
-		(at 36.83 134.62 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7b307587-ed6d-4502-ae70-f77312063a0f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 25.1967 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "WIPER_HIGH"
+	(hierarchical_label "WIPER_HIGH"
 		(shape input)
 		(at 55.88 38.1 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7e73e7d1-17c7-46f3-ba7f-afd8f1eaca5c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 70.1138 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "04099467-338e-4e05-9312-278cf273fe5d")
 	)
-	(global_label "LED_HORN"
+	(hierarchical_label "LED_RIGHT"
 		(shape input)
-		(at 80.01 104.14 0)
-		(fields_autoplaced yes)
+		(at 83.82 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "b32435c6-8e9a-4d6d-b5e3-34f44d4a1fb4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.6714 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "1d03bcf9-fd19-41c9-ac72-7ba7a76ff9df")
 	)
-	(global_label "INDIC_RIGHT"
+	(hierarchical_label "INDIC_RIGHT"
 		(shape input)
 		(at 39.37 168.91 180)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "b4eefb72-a863-4931-8cc1-9ce3fbea7984")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.8942 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+		(uuid "35f7a836-7881-4f47-aecd-379cba6bea61")
+	)
+	(hierarchical_label "WIPER_MID"
+		(shape input)
+		(at 55.88 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
+		(uuid "5a704da0-4769-419d-98eb-05b39f8e91b9")
+	)
+	(hierarchical_label "LED_HORN"
+		(shape input)
+		(at 80.01 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a9ebdbe-bdc9-488a-9003-387a8c137c42")
+	)
+	(hierarchical_label "HORN"
+		(shape input)
+		(at 35.56 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "66fc6f4c-eb1e-4709-891c-a44f9377848d")
+	)
+	(hierarchical_label "INDIC_HAZARD"
+		(shape input)
+		(at 39.37 181.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "711f1b82-c982-4102-a600-796b833fa959")
+	)
+	(hierarchical_label "WIPER_LOW"
+		(shape input)
+		(at 55.88 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "75041cc5-8944-49f5-82dc-bb7babd8180e")
+	)
+	(hierarchical_label "INDIC_LEFT"
+		(shape input)
+		(at 39.37 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "79d6e547-ac0e-4ab3-bcc3-baf1c7338639")
+	)
+	(hierarchical_label "WIPER_OFF"
+		(shape input)
+		(at 55.88 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8dbea95c-52b3-4f6d-acda-f07fec38322c")
+	)
+	(hierarchical_label "DEADMAN"
+		(shape input)
+		(at 36.83 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ef064922-9972-4bad-8556-6ec6abc6b97b")
+	)
+	(hierarchical_label "LED_LEFT"
+		(shape input)
+		(at 83.82 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f1e5e8e5-9a9b-4452-9a92-32ce7cc614f6")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
