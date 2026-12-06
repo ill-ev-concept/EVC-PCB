@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "STM32WBA55CGU6") (type "KiCad") (uri "/Users/vaibhavgandikota/Downloads/LIB_STM32WBA55CGU6/STM32WBA55CGU6/KiCad/STM32WBA55CGU6.kicad_sym") (options "") (descr ""))
+)
