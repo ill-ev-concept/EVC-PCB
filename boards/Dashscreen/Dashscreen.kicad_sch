@@ -16301,7 +16301,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_02x05_Odd_Even"
+		(property "Value" "Prog_Header"
 			(at 289.56 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
