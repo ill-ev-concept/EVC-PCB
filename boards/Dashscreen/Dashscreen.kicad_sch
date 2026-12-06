@@ -5,7 +5,7 @@
 	(uuid "8a843314-d307-4c32-9606-9f1cd8fcd73b")
 	(paper "A3")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x10"
+		(symbol "Connector_Generic:Conn_02x05_Odd_Even"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 12.7 0)
+				(at 1.27 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x10"
-				(at 0 -15.24 0)
+			(property "Value" "Conn_02x05_Odd_Even"
+				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,38 +90,16 @@
 					)
 				)
 			)
-			(symbol "Conn_01x10_1_1"
+			(symbol "Conn_02x05_Odd_Even_1_1"
 				(rectangle
-					(start -1.27 11.43)
-					(end 1.27 -13.97)
+					(start -1.27 6.35)
+					(end 3.81 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 10.287)
-					(end 0 10.033)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
 					)
 				)
 				(rectangle
@@ -180,8 +158,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
+					(start 3.81 5.207)
+					(end 2.54 4.953)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -191,8 +169,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
+					(start 3.81 2.667)
+					(end 2.54 2.413)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -202,8 +180,30 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -12.573)
-					(end 0 -12.827)
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -213,7 +213,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 10.16 0)
+					(at -5.08 5.08 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -231,7 +231,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 7.62 0)
+					(at 7.62 5.08 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -249,7 +249,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 5.08 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -267,7 +267,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at 7.62 2.54 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -303,7 +303,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at 7.62 0 180)
 					(length 3.81)
 					(name "Pin_6"
 						(effects
@@ -321,7 +321,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
 					(name "Pin_7"
 						(effects
@@ -339,7 +339,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -7.62 0)
+					(at 7.62 -2.54 180)
 					(length 3.81)
 					(name "Pin_8"
 						(effects
@@ -357,7 +357,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 0)
+					(at -5.08 -5.08 0)
 					(length 3.81)
 					(name "Pin_9"
 						(effects
@@ -375,7 +375,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -12.7 0)
+					(at 7.62 -5.08 180)
 					(length 3.81)
 					(name "Pin_10"
 						(effects
@@ -6730,7 +6730,7 @@
 	)
 	(rectangle
 		(start 273.05 133.35)
-		(end 306.07 165.1)
+		(end 306.07 157.48)
 		(stroke
 			(width 0)
 			(type default)
@@ -6921,10 +6921,10 @@
 		(uuid "336505f8-e66b-4174-8fbb-8f2c4badaa40")
 	)
 	(junction
-		(at 283.21 143.51)
+		(at 295.91 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3d3ebc02-2281-4e99-885e-9551907f4c44")
+		(uuid "3441df06-78e9-4f77-9f4e-0138fb95d962")
 	)
 	(junction
 		(at 191.77 41.91)
@@ -7167,12 +7167,6 @@
 		(uuid "e58ea14b-1f04-48b8-92fa-1d396b9254c0")
 	)
 	(junction
-		(at 285.75 158.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6cbcacc-e5fb-483b-8b41-16072290f9d0")
-	)
-	(junction
 		(at 114.3 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7197,12 +7191,6 @@
 		(uuid "f807f687-2b8c-49f4-9c9d-3003316677e9")
 	)
 	(junction
-		(at 285.75 135.89)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f8641d96-300f-4ca5-abc0-0811dc162cf5")
-	)
-	(junction
 		(at 245.11 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7225,10 +7213,6 @@
 		(uuid "01e7c6de-79c9-4b60-8898-03e8e80f736e")
 	)
 	(no_connect
-		(at 285.75 153.67)
-		(uuid "096ff47c-b956-472d-aeb5-fc876a099542")
-	)
-	(no_connect
 		(at 294.64 196.85)
 		(uuid "2566bbb0-8a31-4d88-9d6a-f55d2419c1ee")
 	)
@@ -7243,6 +7227,10 @@
 	(no_connect
 		(at 243.84 148.59)
 		(uuid "b622ecb8-d7b4-49e7-b296-95f4562664be")
+	)
+	(no_connect
+		(at 295.91 151.13)
+		(uuid "f87ae714-061f-4c69-9383-c9eef210d06d")
 	)
 	(wire
 		(pts
@@ -7446,16 +7434,6 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 135.89) (xy 285.75 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1edd3042-eb63-43ed-9023-59823d253dd9")
-	)
-	(wire
-		(pts
 			(xy 102.87 50.8) (xy 105.41 50.8)
 		)
 		(stroke
@@ -7473,16 +7451,6 @@
 			(type default)
 		)
 		(uuid "1fa166ff-c7c8-40b4-9980-e61c2cd9a8ed")
-	)
-	(wire
-		(pts
-			(xy 284.48 158.75) (xy 285.75 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23414c9d-1965-4bcf-a149-d58b6df9a283")
 	)
 	(wire
 		(pts
@@ -7676,6 +7644,16 @@
 	)
 	(wire
 		(pts
+			(xy 295.91 146.05) (xy 295.91 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e0a690c-4658-4204-ad2f-5aaf7cfe2f09")
+	)
+	(wire
+		(pts
 			(xy 273.05 222.25) (xy 276.86 222.25)
 		)
 		(stroke
@@ -7816,16 +7794,6 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 148.59) (xy 285.75 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a8ddc40-956d-4b82-92dc-35fc04f55968")
-	)
-	(wire
-		(pts
 			(xy 267.97 222.25) (xy 273.05 222.25)
 		)
 		(stroke
@@ -7843,16 +7811,6 @@
 			(type default)
 		)
 		(uuid "5bf2aba7-5c79-4baf-a63c-f56e31b79832")
-	)
-	(wire
-		(pts
-			(xy 283.21 135.89) (xy 285.75 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c14a235-25ad-484e-a64e-d91835649b9a")
 	)
 	(wire
 		(pts
@@ -8206,16 +8164,6 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 143.51) (xy 285.75 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e4cf563-3102-4877-9a5a-7adf9924756d")
-	)
-	(wire
-		(pts
 			(xy 227.33 34.29) (xy 238.76 34.29)
 		)
 		(stroke
@@ -8313,16 +8261,6 @@
 			(type default)
 		)
 		(uuid "aee75a7d-99db-4394-86ef-1b8a216814ae")
-	)
-	(wire
-		(pts
-			(xy 283.21 143.51) (xy 283.21 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af90ab6a-94fd-49f9-b54a-950fa609fc78")
 	)
 	(wire
 		(pts
@@ -8563,16 +8501,6 @@
 			(type default)
 		)
 		(uuid "d1f2b7bd-6e88-4f9f-af77-fcb494304ceb")
-	)
-	(wire
-		(pts
-			(xy 285.75 156.21) (xy 285.75 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d38dac66-5f04-4a29-858a-e18c331a5159")
 	)
 	(wire
 		(pts
@@ -8875,7 +8803,7 @@
 		(uuid "2afabd95-8dde-42fb-a93f-25b0fa205918")
 	)
 	(label "SWCLK"
-		(at 285.75 140.97 180)
+		(at 283.21 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9125,7 +9053,7 @@
 		(uuid "c647830b-7320-4562-8ff8-4cd610d12d15")
 	)
 	(label "SWO"
-		(at 285.75 146.05 180)
+		(at 283.21 148.59 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9185,7 +9113,7 @@
 		(uuid "ee1d28b4-82e2-405f-88f3-f2ff247163d4")
 	)
 	(label "SWDIO"
-		(at 285.75 151.13 180)
+		(at 283.21 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9750,84 +9678,6 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 284.48 158.75 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1449428c-4c64-4da2-91cf-7b8cbdbe9131")
-		(property "Reference" "#PWR027"
-			(at 284.48 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 284.48 163.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 284.48 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 284.48 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 284.48 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca97e71d-3543-4977-a6f6-b6090304f0ae")
-		)
-		(instances
-			(project "Dashscreen"
-				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
-					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -11627,6 +11477,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 295.91 146.05 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4e9b1820-9e18-4434-b3b1-6b8c2da54f3b")
+		(property "Reference" "#PWR039"
+			(at 292.1 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 299.72 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 295.91 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebbe9216-114f-4f0d-93ec-42402d1cdb37")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 217.17 143.51 0)
 		(unit 1)
@@ -11938,6 +11867,85 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 295.91 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d962ca9-9438-4aed-acf6-eafbb84b7930")
+		(property "Reference" "#PWR040"
+			(at 302.26 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 299.72 153.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 295.91 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf20208b-211e-47bd-bad0-ada9adc4b3be")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -13454,85 +13462,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 283.21 143.51 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99f0c613-060e-4883-bf95-d2ca136b7000")
-		(property "Reference" "#PWR026"
-			(at 287.02 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 279.4 143.5099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 283.21 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 283.21 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d20dff9-5c22-40de-aacf-2e24a97c76e5")
-		)
-		(instances
-			(project "Dashscreen"
-				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 118.11 237.49 0)
 		(unit 1)
@@ -13687,112 +13616,6 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x10")
-		(at 290.83 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e1040ee-74f6-4c8c-b810-94133405f08e")
-		(property "Reference" "J2"
-			(at 293.37 146.0499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Prog_Header"
-			(at 293.37 148.5899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_SO:SOP-8_6.62x9.15mm_P2.54mm"
-			(at 290.83 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 290.83 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 290.83 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "263fbce0-aa9f-45a7-83b6-f7729510d592")
-		)
-		(pin "8"
-			(uuid "cc7ab8fc-2613-4745-ae24-aed34e460014")
-		)
-		(pin "10"
-			(uuid "83ee5355-f98e-4c57-a613-95b8236e7f96")
-		)
-		(pin "7"
-			(uuid "4ca446b4-a863-455f-af63-77ff6b6edf90")
-		)
-		(pin "1"
-			(uuid "386f3fef-3549-4edc-8a35-b60448b2ec19")
-		)
-		(pin "3"
-			(uuid "d7bece32-c2ae-443c-b334-25ca4179e821")
-		)
-		(pin "9"
-			(uuid "4490cfc3-fc47-4e72-95db-7884957dfa1e")
-		)
-		(pin "6"
-			(uuid "37fef54d-ff50-4b72-a55d-2519210b3168")
-		)
-		(pin "2"
-			(uuid "5b3d5b38-91f9-492b-bc73-a16d77948f5a")
-		)
-		(pin "4"
-			(uuid "c54cc28e-07bd-481f-8580-15b516d06629")
-		)
-		(instances
-			(project "Dashscreen"
-				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -14038,6 +13861,164 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 283.21 153.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a67cdd54-d44f-47a0-ba25-ae056c5b3029")
+		(property "Reference" "#PWR041"
+			(at 276.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 279.4 153.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 283.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 283.21 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e930c74-3f1e-4ff2-83b4-c05c5670dafe")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 295.91 143.51 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a682eba7-c1bd-46c2-86e6-c1630fcafba8")
+		(property "Reference" "#PWR038"
+			(at 292.1 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 299.72 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 295.91 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 295.91 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c1df347-b40a-4592-b3c5-43e35e326823")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 209.55 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -14109,85 +14090,6 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 283.21 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a8a6bd53-ef65-4798-b8fd-47edf0f3cf38")
-		(property "Reference" "#PWR025"
-			(at 287.02 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 279.4 135.8899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 283.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 283.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 283.21 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0711555-90bf-46a2-8891-edee71bf007d")
-		)
-		(instances
-			(project "Dashscreen"
-				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -15942,6 +15844,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 283.21 143.51 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efd07c10-03c6-4a87-aa78-fbd459572d5f")
+		(property "Reference" "#PWR037"
+			(at 287.02 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 279.4 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 283.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 283.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 283.21 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f18e0d1a-b066-4448-8d24-f02aeb868dd8")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 114.3 50.8 0)
 		(unit 1)
@@ -16293,6 +16274,110 @@
 			(project "Dashscreen"
 				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x05_Odd_Even")
+		(at 288.29 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f80d3a6d-1fff-4b05-8623-ec35ed574340")
+		(property "Reference" "J2"
+			(at 289.56 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x05_Odd_Even"
+			(at 289.56 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 288.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 288.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 288.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4629df46-82ef-4015-8645-868c14942933")
+		)
+		(pin "2"
+			(uuid "b574fec5-c905-4373-a435-3854722efdfa")
+		)
+		(pin "3"
+			(uuid "d1cb9a47-5d96-409b-a214-a40fd2551395")
+		)
+		(pin "4"
+			(uuid "9b16011d-7589-4d91-9d4c-68d9185dddb3")
+		)
+		(pin "5"
+			(uuid "41c6fb48-aa15-480c-be04-c27083cee638")
+		)
+		(pin "6"
+			(uuid "8c335ff9-df71-415c-8560-6314ff44b59b")
+		)
+		(pin "7"
+			(uuid "e3307ad2-c67f-48d6-bb3c-3a72f0909cd4")
+		)
+		(pin "8"
+			(uuid "e61cf504-1ac5-40f3-83a1-27188c928517")
+		)
+		(pin "9"
+			(uuid "57e6dba3-0245-4103-9a02-7f802ab97a94")
+		)
+		(pin "10"
+			(uuid "6e5698fb-2f73-46f5-8997-aa1cff47fb5d")
+		)
+		(instances
+			(project "Dashscreen"
+				(path "/8a843314-d307-4c32-9606-9f1cd8fcd73b"
+					(reference "J2")
 					(unit 1)
 				)
 			)
