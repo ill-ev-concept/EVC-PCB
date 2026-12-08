@@ -5096,12 +5096,6 @@
 		(uuid "582399f9-3f3a-5a17-b778-9070883b201a")
 	)
 	(junction
-		(at 118.11 218.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "687a12a3-e52f-4be6-85a0-f248da24f69a")
-	)
-	(junction
 		(at 99.06 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5222,6 +5216,12 @@
 		(uuid "d2fea320-0fc2-57b9-a9c3-9e4041b772f1")
 	)
 	(junction
+		(at 118.11 218.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d308dc03-9a20-495c-95fc-9d02c63c820d")
+	)
+	(junction
 		(at 133.35 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5284,6 +5284,16 @@
 			(type default)
 		)
 		(uuid "06d3660d-5d19-5a27-8cf9-6bef1c6f13ba")
+	)
+	(wire
+		(pts
+			(xy 118.11 218.44) (xy 140.97 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "072ac35e-3249-480e-b6e8-4b78444a2450")
 	)
 	(wire
 		(pts
@@ -5824,16 +5834,6 @@
 			(type default)
 		)
 		(uuid "77ec4610-b987-5d6e-9261-5b6be8793dcc")
-	)
-	(wire
-		(pts
-			(xy 118.11 218.44) (xy 138.43 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "788f8c4a-4e35-4af5-90d6-5269792bf88f")
 	)
 	(wire
 		(pts
@@ -6515,6 +6515,28 @@
 		)
 		(uuid "b70bdfa2-4eca-56a9-9ddc-b1f495f14e65")
 	)
+	(global_label "CAN5V"
+		(shape input)
+		(at 140.97 218.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "16013614-08d5-422a-94c3-78589f1c066f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.9424 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "PGOOD"
 		(shape input)
 		(at 283.21 74.93 180)
@@ -6845,50 +6867,6 @@
 			)
 		)
 	)
-	(global_label "ISO_5V"
-		(shape output)
-		(at 138.43 218.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a4274dbe-8f21-482b-a1a3-5807bc5b1f10")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 218.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "ISO_GND"
-		(shape output)
-		(at 138.43 228.6 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ae94bdc5-265c-499d-85ca-56f5ef89d516")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 138.43 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "ISO_GND"
 		(shape output)
 		(at 161.29 228.6 180)
@@ -6929,6 +6907,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CANGND"
+		(shape input)
+		(at 138.43 228.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df882558-8359-498c-893e-344c15cf7958")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.9748 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
