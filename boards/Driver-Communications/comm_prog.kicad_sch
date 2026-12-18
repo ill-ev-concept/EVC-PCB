@@ -1460,7 +1460,11 @@
 	)
 	(text_box "I2S Pins\n"
 		(exclude_from_sim no)
+<<<<<<< Updated upstream
 		(at 81.28 17.78 0)
+=======
+		(at 76.2 17.78 0)
+>>>>>>> Stashed changes
 		(size 34.29 30.48)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1540,7 +1544,11 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 97.79 34.29) (xy 100.33 34.29)
+=======
+			(xy 92.71 34.29) (xy 95.25 34.29)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -1550,7 +1558,11 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 100.33 36.83) (xy 97.79 36.83)
+=======
+			(xy 95.25 36.83) (xy 92.71 36.83)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -1560,7 +1572,11 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 100.33 38.1) (xy 100.33 36.83)
+=======
+			(xy 95.25 38.1) (xy 95.25 36.83)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -1640,7 +1656,11 @@
 	)
 	(wire
 		(pts
+<<<<<<< Updated upstream
 			(xy 97.79 31.75) (xy 100.33 31.75)
+=======
+			(xy 92.71 31.75) (xy 95.25 31.75)
+>>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -1681,7 +1701,11 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape output)
+<<<<<<< Updated upstream
 		(at 100.33 34.29 0)
+=======
+		(at 95.25 34.29 0)
+>>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1703,7 +1727,11 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape output)
+<<<<<<< Updated upstream
 		(at 100.33 31.75 0)
+=======
+		(at 95.25 31.75 0)
+>>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2067,7 +2095,11 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+<<<<<<< Updated upstream
 		(at 100.33 38.1 0)
+=======
+		(at 95.25 38.1 0)
+>>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2078,7 +2110,11 @@
 		(fields_autoplaced yes)
 		(uuid "69ee1762-edd9-4b44-9c26-91689ce41df2")
 		(property "Reference" "#PWR02"
+<<<<<<< Updated upstream
 			(at 100.33 44.45 0)
+=======
+			(at 95.25 44.45 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2089,7 +2125,11 @@
 			)
 		)
 		(property "Value" "GND"
+<<<<<<< Updated upstream
 			(at 100.33 43.18 0)
+=======
+			(at 95.25 43.18 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2099,7 +2139,11 @@
 			)
 		)
 		(property "Footprint" ""
+<<<<<<< Updated upstream
 			(at 100.33 38.1 0)
+=======
+			(at 95.25 38.1 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2110,7 +2154,11 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< Updated upstream
 			(at 100.33 38.1 0)
+=======
+			(at 95.25 38.1 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2121,7 +2169,11 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+<<<<<<< Updated upstream
 			(at 100.33 38.1 0)
+=======
+			(at 95.25 38.1 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2493,7 +2545,11 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
+<<<<<<< Updated upstream
 		(at 92.71 34.29 0)
+=======
+		(at 87.63 34.29 0)
+>>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2504,7 +2560,11 @@
 		(fields_autoplaced yes)
 		(uuid "f683e830-54a7-4410-95f6-32aa8627b98f")
 		(property "Reference" "J3"
+<<<<<<< Updated upstream
 			(at 93.345 26.67 0)
+=======
+			(at 88.265 26.67 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2514,7 +2574,11 @@
 			)
 		)
 		(property "Value" "Conn_01x03_Pin"
+<<<<<<< Updated upstream
 			(at 93.345 29.21 0)
+=======
+			(at 88.265 29.21 0)
+>>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2524,7 +2588,11 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+<<<<<<< Updated upstream
 			(at 92.71 34.29 0)
+=======
+			(at 87.63 34.29 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2535,7 +2603,11 @@
 			)
 		)
 		(property "Datasheet" ""
+<<<<<<< Updated upstream
 			(at 92.71 34.29 0)
+=======
+			(at 87.63 34.29 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2546,7 +2618,11 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
+<<<<<<< Updated upstream
 			(at 92.71 34.29 0)
+=======
+			(at 87.63 34.29 0)
+>>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
