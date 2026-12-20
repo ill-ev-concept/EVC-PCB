@@ -11,8 +11,6 @@
 		(comment 1 "Matthew Wang")
 	)
 	(lib_symbols
-<<<<<<< Updated upstream
-=======
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -194,7 +192,6 @@
 			)
 			(embedded_fonts no)
 		)
->>>>>>> Stashed changes
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -350,8 +347,6 @@
 			)
 			(embedded_fonts no)
 		)
-<<<<<<< Updated upstream
-=======
 		(symbol "Device:D_TVS"
 			(pin_numbers
 				(hide yes)
@@ -518,7 +513,6 @@
 			)
 			(embedded_fonts no)
 		)
->>>>>>> Stashed changes
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1533,10 +1527,7 @@
 				(hide yes)
 			)
 			(exclude_from_sim no)
-<<<<<<< Updated upstream
-=======
 			(in_bom yes)
->>>>>>> Stashed changes
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -1919,12 +1910,6 @@
 			)
 			(embedded_fonts no)
 		)
-<<<<<<< Updated upstream
-	)
-	(text "Virtual ground at Vcc/2"
-		(exclude_from_sim no)
-		(at 116.84 62.23 0)
-=======
 		(symbol "power:PWR_FLAG"
 			(power global)
 			(pin_numbers
@@ -2044,7 +2029,6 @@
 	(text "Virtual ground at Vcc/2"
 		(exclude_from_sim no)
 		(at 126.492 43.942 0)
->>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2054,11 +2038,7 @@
 	)
 	(text "To headphone L/R channels"
 		(exclude_from_sim no)
-<<<<<<< Updated upstream
-		(at 31.242 101.6 0)
-=======
 		(at 31.242 116.84 0)
->>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2066,15 +2046,9 @@
 		)
 		(uuid "57eb65fc-3857-4624-802f-281a0295807c")
 	)
-<<<<<<< Updated upstream
-	(text "Button input from steering wheel"
-		(exclude_from_sim no)
-		(at 71.374 31.242 0)
-=======
 	(text "steering wheel button input\n"
 		(exclude_from_sim no)
 		(at 53.086 56.642 0)
->>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2084,11 +2058,7 @@
 	)
 	(text "From microphone pre-amp\n"
 		(exclude_from_sim no)
-<<<<<<< Updated upstream
-		(at 30.988 75.692 0)
-=======
 		(at 30.988 90.932 0)
->>>>>>> Stashed changes
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2099,11 +2069,7 @@
 	(text_box "User Controls\n"
 		(exclude_from_sim no)
 		(at 16.51 17.78 0)
-<<<<<<< Updated upstream
-		(size 82.55 41.91)
-=======
 		(size 86.36 58.42)
->>>>>>> Stashed changes
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2122,13 +2088,8 @@
 	)
 	(text_box "Headphone Audio Amplification\n"
 		(exclude_from_sim no)
-<<<<<<< Updated upstream
-		(at 104.14 17.78 0)
-		(size 151.13 90.17)
-=======
 		(at 106.68 17.78 0)
 		(size 157.48 90.17)
->>>>>>> Stashed changes
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2147,13 +2108,8 @@
 	)
 	(text_box "Audio Jacks"
 		(exclude_from_sim no)
-<<<<<<< Updated upstream
-		(at 16.51 64.77 0)
-		(size 82.55 43.18)
-=======
 		(at 16.51 80.01 0)
 		(size 86.36 43.18)
->>>>>>> Stashed changes
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -2171,9 +2127,6 @@
 		(uuid "c912735e-bdee-4015-b8b4-e224621ffb4e")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 173.99 78.74)
-=======
 		(at 86.36 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2187,51 +2140,29 @@
 	)
 	(junction
 		(at 160.02 85.09)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17018660-6e9b-4d0c-9798-ccaa6d6dbd9c")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 115.57 40.64)
-=======
 		(at 142.24 43.18)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "200b2317-22e1-49ce-b739-c584adbbf7ea")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 224.79 69.85)
-=======
 		(at 210.82 76.2)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "392a4fd0-6fc3-4489-9a57-5500a59f566e")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 81.28 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "516cbe12-6412-4d57-ba4a-57bd05f3baba")
-	)
-	(junction
-		(at 34.29 33.02)
-=======
 		(at 31.75 35.56)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "604c10b1-87da-4ee7-be11-2bbb071c8930")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 161.29 59.69)
-=======
 		(at 227.33 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2239,15 +2170,11 @@
 	)
 	(junction
 		(at 147.32 66.04)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76646f72-75c1-4dc6-871c-a6f2d77c56d4")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 173.99 59.69)
-=======
 		(at 60.96 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2255,25 +2182,17 @@
 	)
 	(junction
 		(at 160.02 66.04)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b070807-cd14-4f2f-8737-e01d63ae52f7")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 40.64 40.64)
-=======
 		(at 38.1 43.18)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92445630-7b88-4675-8a57-72f2bb82a9e6")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 179.07 57.15)
-=======
 		(at 207.01 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2281,31 +2200,17 @@
 	)
 	(junction
 		(at 165.1 63.5)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a130e812-d3a5-4595-b90b-61d15938cb66")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 125.73 40.64)
-=======
 		(at 152.4 43.18)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1cdf3c9-2493-4039-99fe-6328b986d138")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 67.31 39.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae009234-bfd1-4536-a0a6-5e46c7cd8a81")
-	)
-	(junction
-		(at 224.79 57.15)
-=======
 		(at 69.85 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2319,15 +2224,11 @@
 	)
 	(junction
 		(at 212.09 63.5)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c39342bd-7ddf-4f42-93b2-9c1c40241a38")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 182.88 59.69)
-=======
 		(at 234.95 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2335,38 +2236,25 @@
 	)
 	(junction
 		(at 168.91 66.04)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da553306-1e39-4389-be95-272d6a0fdbb3")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 80.01 76.2)
-=======
 		(at 82.55 91.44)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef9ff08d-05ed-4a04-9a8b-18306f224ca8")
 	)
 	(junction
-<<<<<<< Updated upstream
-		(at 185.42 78.74)
-=======
 		(at 171.45 85.09)
->>>>>>> Stashed changes
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f2a963be-7ace-400a-b3af-d98fcbc66f9c")
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 234.95 57.15) (xy 238.76 57.15)
-=======
 			(xy 220.98 63.5) (xy 227.33 63.5)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2376,29 +2264,17 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 67.31 38.1) (xy 67.31 39.37)
-=======
 			(xy 234.95 33.02) (xy 234.95 34.29)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-<<<<<<< Updated upstream
-		(uuid "091a147d-2cbc-44d4-a847-3c39646039da")
-	)
-	(wire
-		(pts
-			(xy 157.48 59.69) (xy 163.83 59.69)
-=======
 		(uuid "04f22f0c-4a68-4e1e-8e7d-39bc4cf5f99a")
 	)
 	(wire
 		(pts
 			(xy 143.51 66.04) (xy 149.86 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2408,9 +2284,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 76.2) (xy 83.82 76.2)
-=======
 			(xy 63.5 93.98) (xy 60.96 93.98)
 		)
 		(stroke
@@ -2422,7 +2295,6 @@
 	(wire
 		(pts
 			(xy 60.96 91.44) (xy 83.82 91.44)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2432,11 +2304,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 220.98 59.69) (xy 224.79 59.69)
-=======
 			(xy 207.01 66.04) (xy 210.82 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2446,11 +2314,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 125.73 40.64) (xy 125.73 43.18)
-=======
 			(xy 152.4 43.18) (xy 152.4 45.72)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2460,9 +2324,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 102.87) (xy 71.12 102.87)
-=======
 			(xy 226.06 55.88) (xy 209.55 55.88)
 		)
 		(stroke
@@ -2474,7 +2335,6 @@
 	(wire
 		(pts
 			(xy 60.96 118.11) (xy 68.58 118.11)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2484,11 +2344,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 96.52) (xy 64.77 96.52)
-=======
 			(xy 60.96 111.76) (xy 64.77 111.76)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2498,11 +2354,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 173.99 60.96) (xy 173.99 59.69)
-=======
 			(xy 160.02 67.31) (xy 160.02 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2512,11 +2364,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 80.01 77.47) (xy 80.01 76.2)
-=======
 			(xy 82.55 92.71) (xy 82.55 91.44)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2526,11 +2374,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 179.07 57.15) (xy 185.42 57.15)
-=======
 			(xy 165.1 63.5) (xy 171.45 63.5)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2540,11 +2384,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 161.29 78.74) (xy 161.29 59.69)
-=======
 			(xy 147.32 85.09) (xy 147.32 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2554,9 +2394,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 220.98 50.8) (xy 220.98 52.07)
-=======
 			(xy 69.85 43.18) (xy 69.85 48.26)
 		)
 		(stroke
@@ -2568,7 +2405,6 @@
 	(wire
 		(pts
 			(xy 207.01 57.15) (xy 207.01 58.42)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2578,11 +2414,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 115.57 39.37) (xy 115.57 40.64)
-=======
 			(xy 142.24 41.91) (xy 142.24 43.18)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2592,9 +2424,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 224.79 59.69) (xy 224.79 69.85)
-=======
 			(xy 86.36 43.18) (xy 86.36 45.72)
 		)
 		(stroke
@@ -2606,7 +2435,6 @@
 	(wire
 		(pts
 			(xy 210.82 66.04) (xy 210.82 76.2)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2616,21 +2444,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 67.31 49.53) (xy 67.31 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40dae132-f8c8-43da-869f-944a26c18f02")
-	)
-	(wire
-		(pts
-			(xy 182.88 41.91) (xy 182.88 59.69)
-=======
 			(xy 168.91 48.26) (xy 168.91 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2640,11 +2454,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 171.45 59.69) (xy 173.99 59.69)
-=======
 			(xy 157.48 66.04) (xy 160.02 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2654,9 +2464,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 91.44 76.2) (xy 93.98 76.2)
-=======
 			(xy 60.96 95.25) (xy 60.96 93.98)
 		)
 		(stroke
@@ -2668,7 +2475,6 @@
 	(wire
 		(pts
 			(xy 91.44 91.44) (xy 93.98 91.44)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2678,11 +2484,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 40.64 36.83) (xy 40.64 40.64)
-=======
 			(xy 38.1 39.37) (xy 38.1 43.18)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2692,9 +2494,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 96.52) (xy 60.96 97.79)
-=======
 			(xy 209.55 63.5) (xy 213.36 63.5)
 		)
 		(stroke
@@ -2706,7 +2505,6 @@
 	(wire
 		(pts
 			(xy 60.96 111.76) (xy 60.96 113.03)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2716,9 +2514,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 224.79 82.55) (xy 207.01 82.55)
-=======
 			(xy 69.85 55.88) (xy 69.85 58.42)
 		)
 		(stroke
@@ -2730,7 +2525,6 @@
 	(wire
 		(pts
 			(xy 210.82 88.9) (xy 193.04 88.9)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2740,9 +2534,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 234.95 69.85) (xy 238.76 69.85)
-=======
 			(xy 86.36 43.18) (xy 92.71 43.18)
 		)
 		(stroke
@@ -2754,7 +2545,6 @@
 	(wire
 		(pts
 			(xy 220.98 76.2) (xy 227.33 76.2)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2764,11 +2554,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 125.73 40.64) (xy 179.07 40.64)
-=======
 			(xy 152.4 43.18) (xy 165.1 43.18)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2778,11 +2564,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 199.39 41.91) (xy 182.88 41.91)
-=======
 			(xy 185.42 48.26) (xy 168.91 48.26)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2792,11 +2574,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 34.29 40.64) (xy 40.64 40.64)
-=======
 			(xy 31.75 43.18) (xy 38.1 43.18)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2806,11 +2584,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 173.99 59.69) (xy 185.42 59.69)
-=======
 			(xy 160.02 66.04) (xy 171.45 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2820,11 +2594,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 34.29 33.02) (xy 36.83 33.02)
-=======
 			(xy 31.75 35.56) (xy 34.29 35.56)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2834,9 +2604,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 115.57 29.21) (xy 115.57 31.75)
-=======
 			(xy 82.55 43.18) (xy 86.36 43.18)
 		)
 		(stroke
@@ -2858,7 +2625,6 @@
 	(wire
 		(pts
 			(xy 142.24 31.75) (xy 142.24 34.29)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2868,11 +2634,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 220.98 73.66) (xy 220.98 72.39)
-=======
 			(xy 207.01 80.01) (xy 207.01 78.74)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2882,11 +2644,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 224.79 69.85) (xy 224.79 82.55)
-=======
 			(xy 210.82 76.2) (xy 210.82 88.9)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2896,29 +2654,17 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 78.74 39.37) (xy 86.36 39.37)
-=======
 			(xy 227.33 63.5) (xy 234.95 63.5)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-<<<<<<< Updated upstream
-		(uuid "9e3194b0-08c9-4da8-a5ef-6e2fbe87f8d2")
-	)
-	(wire
-		(pts
-			(xy 179.07 40.64) (xy 179.07 57.15)
-=======
 		(uuid "9bb525d5-f83f-4520-a3fb-601978d33d5b")
 	)
 	(wire
 		(pts
 			(xy 165.1 43.18) (xy 165.1 63.5)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2928,11 +2674,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 173.99 68.58) (xy 173.99 69.85)
-=======
 			(xy 160.02 74.93) (xy 160.02 76.2)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2942,9 +2684,6 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 199.39 82.55) (xy 185.42 82.55)
-=======
 			(xy 227.33 76.2) (xy 234.95 76.2)
 		)
 		(stroke
@@ -2956,7 +2695,6 @@
 	(wire
 		(pts
 			(xy 185.42 88.9) (xy 171.45 88.9)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2966,11 +2704,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 125.73 50.8) (xy 125.73 53.34)
-=======
 			(xy 152.4 53.34) (xy 152.4 54.61)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2980,11 +2714,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 173.99 78.74) (xy 173.99 81.28)
-=======
 			(xy 160.02 85.09) (xy 160.02 87.63)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -2994,11 +2724,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 72.39) (xy 64.77 72.39)
-=======
 			(xy 60.96 87.63) (xy 64.77 87.63)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3008,11 +2734,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 60.96 100.33) (xy 71.12 100.33)
-=======
 			(xy 60.96 115.57) (xy 68.58 115.57)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3022,11 +2744,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 40.64 40.64) (xy 40.64 41.91)
-=======
 			(xy 38.1 43.18) (xy 38.1 44.45)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3036,11 +2754,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 115.57 40.64) (xy 125.73 40.64)
-=======
 			(xy 142.24 43.18) (xy 152.4 43.18)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3050,21 +2764,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 67.31 26.67) (xy 67.31 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1000b09-9e21-4f96-9f18-fe7a00885eef")
-	)
-	(wire
-		(pts
-			(xy 40.64 27.94) (xy 40.64 29.21)
-=======
 			(xy 38.1 30.48) (xy 38.1 31.75)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3074,11 +2774,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 115.57 40.64) (xy 115.57 41.91)
-=======
 			(xy 142.24 43.18) (xy 142.24 44.45)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3088,11 +2784,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 147.32 59.69) (xy 149.86 59.69)
-=======
 			(xy 133.35 66.04) (xy 135.89 66.04)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -3102,11 +2794,7 @@
 	)
 	(wire
 		(pts
-<<<<<<< Updated upstream
-			(xy 30.48 33.02) (xy 34.29 33.02)
-=======
 			(xy 27.94 35.56) (xy 31.75 35.56)
->>>>>>> Stashed changes
 		)
 		(stroke
 			(width 0)
@@ -4621,9 +4309,6 @@
 			)
 		)
 		(property "Datasheet" ""
-<<<<<<< Updated upstream
-			(at 87.63 76.2 0)
-=======
 			(at 69.85 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4702,7 +4387,6 @@
 		)
 		(property "Datasheet" ""
 			(at 87.63 91.44 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8575,13 +8259,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Datasheet" ""
-			(at 74.93 39.37 0)
-=======
 		(property "Datasheet" "https://www.mccsemi.com/pdf/Products/ESDSLC3V3D3B(SOD-323).pdf"
 			(at 227.33 80.01 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8591,13 +8270,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Description" "Resistor"
-			(at 74.93 39.37 0)
-=======
 		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 227.33 80.01 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,28 +8281,16 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(pin "2"
-			(uuid "94c405e8-fbb8-485b-af47-9d212b55e85c")
-		)
-		(pin "1"
-			(uuid "2a0de056-f620-4c66-b492-1375d4aa86f1")
-=======
 		(pin "1"
 			(uuid "3031d9e1-6533-41a7-9a49-e710782e6d5c")
 		)
 		(pin "2"
 			(uuid "3f8111b5-8274-4e32-9e3e-e05659184fd7")
->>>>>>> Stashed changes
 		)
 		(instances
 			(project "driver_communications"
 				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e5fca094-4d5e-4228-b40e-af8dcb103d99"
-<<<<<<< Updated upstream
-					(reference "R3")
-=======
 					(reference "D3")
->>>>>>> Stashed changes
 					(unit 1)
 				)
 			)
@@ -8636,11 +8298,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-<<<<<<< Updated upstream
-		(at 203.2 82.55 90)
-=======
 		(at 189.23 88.9 90)
->>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8650,11 +8308,7 @@
 		(dnp no)
 		(uuid "cc295484-ee07-4294-8f09-22f22b2f1a88")
 		(property "Reference" "R9"
-<<<<<<< Updated upstream
-			(at 202.692 85.09 90)
-=======
 			(at 188.722 91.44 90)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8664,11 +8318,7 @@
 			)
 		)
 		(property "Value" "10k"
-<<<<<<< Updated upstream
-			(at 202.692 87.63 90)
-=======
 			(at 188.722 93.98 90)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8678,11 +8328,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-<<<<<<< Updated upstream
-			(at 203.2 84.328 90)
-=======
 			(at 189.23 90.678 90)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,11 +8339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-<<<<<<< Updated upstream
-			(at 203.2 82.55 0)
-=======
 			(at 189.23 88.9 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,11 +8350,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-<<<<<<< Updated upstream
-			(at 203.2 82.55 0)
-=======
 			(at 189.23 88.9 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8738,13 +8376,8 @@
 		)
 	)
 	(symbol
-<<<<<<< Updated upstream
-		(lib_id "power:+3V3")
-		(at 220.98 50.8 0)
-=======
 		(lib_id "power:GND")
 		(at 60.96 102.87 0)
->>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8753,15 +8386,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-<<<<<<< Updated upstream
-		(uuid "d18f7396-e140-4246-a0e3-21510de9fe37")
-		(property "Reference" "#PWR018"
-			(at 220.98 54.61 0)
-=======
 		(uuid "d1427330-f539-45c7-b8dd-1ee8054abe99")
 		(property "Reference" "#PWR046"
 			(at 60.96 109.22 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8771,13 +8398,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Value" "+3V3"
-			(at 220.98 45.72 0)
-=======
 		(property "Value" "GND"
 			(at 60.96 107.95 0)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8786,13 +8408,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
-			(at 220.98 50.8 0)
-=======
 		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
 			(at 60.96 102.87 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8803,9 +8420,6 @@
 			)
 		)
 		(property "Datasheet" ""
-<<<<<<< Updated upstream
-			(at 220.98 50.8 0)
-=======
 			(at 60.96 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8885,7 +8499,6 @@
 		)
 		(property "Datasheet" ""
 			(at 207.01 57.15 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8896,11 +8509,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-<<<<<<< Updated upstream
-			(at 220.98 50.8 0)
-=======
 			(at 207.01 57.15 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8924,11 +8533,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-<<<<<<< Updated upstream
-		(at 238.76 36.83 0)
-=======
 		(at 234.95 41.91 0)
->>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8939,11 +8544,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6085147-6842-4a94-bfd7-e086d61c0fdc")
 		(property "Reference" "C21"
-<<<<<<< Updated upstream
-			(at 242.57 35.5599 0)
-=======
 			(at 238.76 40.6399 0)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8953,13 +8554,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Value" "C"
-			(at 242.57 38.0999 0)
-=======
 		(property "Value" "0.1uF"
 			(at 238.76 43.1799 0)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8969,13 +8565,8 @@
 				(justify left)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Footprint" ""
-			(at 239.7252 40.64 0)
-=======
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 235.9152 45.72 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8986,11 +8577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-<<<<<<< Updated upstream
-			(at 238.76 36.83 0)
-=======
 			(at 234.95 41.91 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9001,11 +8588,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-<<<<<<< Updated upstream
-			(at 238.76 36.83 0)
-=======
 			(at 234.95 41.91 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9031,13 +8614,8 @@
 		)
 	)
 	(symbol
-<<<<<<< Updated upstream
-		(lib_id "power:GND")
-		(at 115.57 53.34 0)
-=======
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 58.42 43.18 0)
->>>>>>> Stashed changes
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9046,16 +8624,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-<<<<<<< Updated upstream
-		(uuid "ffcf9e33-3463-44cc-9dad-82259dd7d9ac")
-		(property "Reference" "#PWR035"
-			(at 115.57 59.69 0)
-			(hide yes)
-=======
 		(uuid "db89c96c-290f-4aaa-8226-98967a52f0a8")
 		(property "Reference" "J1"
 			(at 59.055 38.1 0)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9064,13 +8635,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Value" "GND"
-			(at 115.57 58.42 0)
-=======
 		(property "Value" "Conn_01x02_Pin"
 			(at 59.055 40.64 0)
->>>>>>> Stashed changes
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9079,13 +8645,8 @@
 				)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Footprint" ""
-			(at 115.57 53.34 0)
-=======
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 58.42 43.18 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9096,9 +8657,6 @@
 			)
 		)
 		(property "Datasheet" ""
-<<<<<<< Updated upstream
-			(at 115.57 53.34 0)
-=======
 			(at 58.42 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9260,7 +8818,6 @@
 		)
 		(property "Datasheet" ""
 			(at 142.24 54.61 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9271,11 +8828,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-<<<<<<< Updated upstream
-			(at 115.57 53.34 0)
-=======
 			(at 142.24 54.61 0)
->>>>>>> Stashed changes
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

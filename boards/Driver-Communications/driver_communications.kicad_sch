@@ -1539,11 +1539,7 @@
 				(justify bottom)
 			)
 		)
-<<<<<<< Updated upstream
-		(property "Datasheet" ""
-=======
 		(property "Datasheet" "https://www.umw-ic.com/static/pdf/71f663f5ded4039c93bc4964839a88b1.pdf"
->>>>>>> Stashed changes
 			(at 204.47 43.18 0)
 			(hide yes)
 			(show_name no)
