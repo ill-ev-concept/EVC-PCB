@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "Custom_Audio") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Custom_Audio.kicad_sym") (options "") (descr ""))
-)
