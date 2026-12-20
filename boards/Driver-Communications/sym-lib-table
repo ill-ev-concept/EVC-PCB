@@ -1,6 +1,6 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "STX-3000") (type "KiCad") (uri "C:/Users/mattw/Downloads/STX-3000/STX-3000.kicad_sym") (options "") (descr ""))
-	(lib (name "LM4808M") (type "KiCad") (uri "C:/Users/mattw/Downloads/LM4808M/LM4808M.kicad_sym") (options "") (descr ""))
+	(lib (name "STX-3000") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Custom_Audio.kicad_sym") (options "") (descr ""))
+	(lib (name "LM4808M") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Custom_Audio.kicad_sym") (options "") (descr ""))
 	(lib (name "DTF13-6P") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/EVC Standard CAN Connector.kicad_sym") (options "") (descr ""))
 )
