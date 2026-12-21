@@ -1540,16 +1540,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 34.29) (xy 95.25 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f89ee53-17b6-4425-b9f1-a9dbdbb976da")
-	)
-	(wire
-		(pts
 			(xy 95.25 36.83) (xy 92.71 36.83)
 		)
 		(stroke
@@ -1640,13 +1630,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 31.75) (xy 95.25 31.75)
+			(xy 92.71 34.29) (xy 95.25 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e1a283cd-307e-4074-ac61-d839b79074f6")
+		(uuid "e097f9b0-bc59-4389-8e9f-e679eed8a557")
 	)
 	(wire
 		(pts
@@ -1657,6 +1647,16 @@
 			(type default)
 		)
 		(uuid "f2547f01-4c8f-4639-ab89-61a4256bef1d")
+	)
+	(wire
+		(pts
+			(xy 92.71 31.75) (xy 95.25 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8ddb4e1-3f51-4861-9c4a-134ecf4678bc")
 	)
 	(wire
 		(pts
@@ -1681,7 +1681,7 @@
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape output)
-		(at 95.25 34.29 0)
+		(at 95.25 31.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1703,7 +1703,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape output)
-		(at 95.25 31.75 0)
+		(at 95.25 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2523,7 +2523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 87.63 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -2534,7 +2534,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
 			(at 87.63 34.29 0)
 			(hide yes)
 			(show_name no)
