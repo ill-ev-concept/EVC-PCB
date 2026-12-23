@@ -3,4 +3,5 @@
 	(lib (name "STX-3000") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Custom_Audio.kicad_sym") (options "") (descr ""))
 	(lib (name "LM4808M") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Custom_Audio.kicad_sym") (options "") (descr ""))
 	(lib (name "DTF13-6P") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/EVC Standard CAN Connector.kicad_sym") (options "") (descr ""))
+	(lib (name "ADP3338AKCZ") (type "KiCad") (uri "${EVC_SYMBOL_DIR}/Regulators.kicad_sym") (options "") (descr ""))
 )
