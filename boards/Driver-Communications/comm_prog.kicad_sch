@@ -11,312 +11,6 @@
 		(comment 1 "Matthew Wang")
 	)
 	(lib_symbols
-		(symbol "CAN Connectors:DTF13-6P"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 21.59 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "DTF13-6P"
-				(at 21.59 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "DTF136P"
-				(at 21.59 -89.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773962-8&DocType=Data%20Sheet&DocLang=English&PartCntxt=DTF13-6P&DocFormat=pdf"
-				(at 21.59 -189.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Body Features: Primary Product Color Black | Configuration Features: Number of Positions 6 | PCB Mount Orientation Right Angle | Number of Rows 2 | Number of Signal Positions 6 | Number of Sections 1 | Contact Features: Mating Pin Diameter .063 INCH | Contact Mating Area Plating Material Tin | Mating Pin Diameter 1.59 MM | Contact Type Pin | Contact Current Rating (Max) 13 AMP | Contact Size Size 16 | Dimensions: Profile Height from PCB 22.35 MM | Connector Width 1.07 INCH | Connector Length 1.165 INCH | PC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "22.98"
-				(at 21.59 -389.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "TE Connectivity"
-				(at 21.59 -489.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "DTF13-6P"
-				(at 21.59 -589.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "571-DTF13-6P"
-				(at 21.59 -689.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-DEUTSCH/DTF13-6P?qs=vkMqrgFpRaiVe8vzOctKAA%3D%3D"
-				(at 21.59 -789.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "DTF13-6P"
-				(at 21.59 -889.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dtf13-6p/te-connectivity"
-				(at 21.59 -989.84 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "DTF13-6P_1_1"
-				(rectangle
-					(start 5.08 7.62)
-					(end 20.32 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 10.16 -12.7 90)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -12.7 90)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 -12.7 90)
-					(length 5.08)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 12.7 270)
-					(length 5.08)
-					(name "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 12.7 270)
-					(length 5.08)
-					(name "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 12.7 270)
-					(length 5.08)
-					(name "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "MH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MH1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 0 180)
-					(length 5.08)
-					(name "MH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "MH2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
@@ -929,6 +623,116 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DTF13-6P:AT04-2P_Vertical"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.016 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "AT04-2P-BM04"
+				(at 0.762 -5.588 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EVC Standard CAN Connector:AT04-2P_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "AT04-2P_Vertical_1_1"
+				(rectangle
+					(start -2.54 6.35)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -5.08 3.81 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -1438,7 +1242,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "CAN Bus Connector\n"
+	(text_box "CAN Bus Connector (Power only)\n"
 		(exclude_from_sim no)
 		(at 19.05 17.78 0)
 		(size 53.34 30.48)
@@ -1499,40 +1303,16 @@
 		(uuid "ec08f3a7-d8da-4ea8-bcfb-c270c3e19ed6")
 	)
 	(junction
-		(at 55.88 35.56)
+		(at 38.1 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "513339c2-8837-458e-9c65-0b69dde935c8")
+		(uuid "a7be965c-0259-4bba-85cf-563ded8a0f2e")
 	)
 	(junction
 		(at 50.8 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c04011a2-f031-4dc0-89d1-09cac4a3aed9")
-	)
-	(no_connect
-		(at 26.67 30.48)
-		(uuid "52e9b4c6-fc72-494a-b00a-1373640d518b")
-	)
-	(no_connect
-		(at 26.67 33.02)
-		(uuid "66b41fce-9edb-4b83-a40b-39bd1698e24d")
-	)
-	(no_connect
-		(at 52.07 33.02)
-		(uuid "6a695481-9adf-4d5b-8849-8a662f1412b0")
-	)
-	(no_connect
-		(at 39.37 20.32)
-		(uuid "857cd5cb-5df5-4dfc-8b7b-de4aae3ec628")
-	)
-	(no_connect
-		(at 39.37 45.72)
-		(uuid "b8df8780-c1a3-404a-b491-df5907814fb3")
-	)
-	(no_connect
-		(at 52.07 30.48)
-		(uuid "bd6b5cd4-1be8-47a6-9d11-96115b101514")
 	)
 	(no_connect
 		(at 44.45 77.47)
@@ -1547,6 +1327,16 @@
 			(type default)
 		)
 		(uuid "13074742-6b62-4c37-8d78-c6382a5026a5")
+	)
+	(wire
+		(pts
+			(xy 35.56 31.75) (xy 38.1 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14165068-61ee-49b7-8941-5dbabb166e37")
 	)
 	(wire
 		(pts
@@ -1570,16 +1360,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 35.56) (xy 26.67 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "516459e0-d9c3-4e85-a1a6-211a79a23e9e")
-	)
-	(wire
-		(pts
 			(xy 44.45 74.93) (xy 50.8 74.93)
 		)
 		(stroke
@@ -1600,13 +1380,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 35.56) (xy 55.88 35.56)
+			(xy 38.1 36.83) (xy 41.91 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "755a5ace-6f7e-47a3-9c68-bb84ae1623e0")
+		(uuid "7e771657-b9c7-4b02-b6ce-24f9eb7304f7")
 	)
 	(wire
 		(pts
@@ -1620,13 +1400,13 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 35.56) (xy 55.88 35.56)
+			(xy 38.1 31.75) (xy 41.91 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8bb08293-05e0-4420-bbbc-d5473fbc96ec")
+		(uuid "ce04672e-fcfe-434a-9f40-6a45cab02caf")
 	)
 	(wire
 		(pts
@@ -1640,16 +1420,6 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 36.83) (xy 24.13 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2547f01-4c8f-4639-ab89-61a4256bef1d")
-	)
-	(wire
-		(pts
 			(xy 92.71 31.75) (xy 95.25 31.75)
 		)
 		(stroke
@@ -1657,16 +1427,6 @@
 			(type default)
 		)
 		(uuid "f8ddb4e1-3f51-4861-9c4a-134ecf4678bc")
-	)
-	(wire
-		(pts
-			(xy 55.88 34.29) (xy 55.88 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd396c78-c3d3-40b7-a94e-91cb00b8e29e")
 	)
 	(hierarchical_label "SWDIO"
 		(shape output)
@@ -1722,6 +1482,84 @@
 			(justify right)
 		)
 		(uuid "97775d71-231d-4d4f-81ae-26761f16332b")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 36.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1801f3fe-227f-47d8-b819-9c195fbf539e")
+		(property "Reference" "#PWR053"
+			(at 38.1 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c46e8244-6eef-4f37-a635-4b2fc8f98e7c")
+		)
+		(instances
+			(project "driver_communications"
+				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -1796,192 +1634,6 @@
 			(project "driver_communications"
 				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CAN Connectors:DTF13-6P")
-		(at 39.37 45.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4860f9e5-7769-4dc4-9c13-a5ede0315421")
-		(property "Reference" "J6"
-			(at 41.5133 20.32 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "DTF13-6P"
-			(at 41.5133 22.86 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "EVC Standard CAN Connector:DTF136P"
-			(at 129.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1-1773962-8&DocType=Data%20Sheet&DocLang=English&PartCntxt=DTF13-6P&DocFormat=pdf"
-			(at 229.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Body Features: Primary Product Color Black | Configuration Features: Number of Positions 6 | PCB Mount Orientation Right Angle | Number of Rows 2 | Number of Signal Positions 6 | Number of Sections 1 | Contact Features: Mating Pin Diameter .063 INCH | Contact Mating Area Plating Material Tin | Mating Pin Diameter 1.59 MM | Contact Type Pin | Contact Current Rating (Max) 13 AMP | Contact Size Size 16 | Dimensions: Profile Height from PCB 22.35 MM | Connector Width 1.07 INCH | Connector Length 1.165 INCH | PC"
-			(at 39.37 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "22.98"
-			(at 429.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 529.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "DTF13-6P"
-			(at 629.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "571-DTF13-6P"
-			(at 729.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity-DEUTSCH/DTF13-6P?qs=vkMqrgFpRaiVe8vzOctKAA%3D%3D"
-			(at 829.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "DTF13-6P"
-			(at 929.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/dtf13-6p/te-connectivity"
-			(at 1029.21 24.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "MH1"
-			(uuid "f978ecae-d89f-4697-b91f-402e545bb553")
-		)
-		(pin "1"
-			(uuid "c246bb7f-644f-461f-b1e4-7f7f72574050")
-		)
-		(pin "6"
-			(uuid "79a65597-476e-49a1-90ce-1645b28a4413")
-		)
-		(pin "MH2"
-			(uuid "91cf75d2-73aa-45d3-8f40-e719ba4c7c23")
-		)
-		(pin "4"
-			(uuid "ae8c8c5c-1793-41bc-aea2-da81bb4784ce")
-		)
-		(pin "2"
-			(uuid "4bee2c09-5d30-4117-8648-882f999eee30")
-		)
-		(pin "3"
-			(uuid "a7eed4ea-0459-4755-9ce3-d0d5dfee6f9c")
-		)
-		(pin "5"
-			(uuid "ebba7f9e-e305-4a7e-98ef-80ba30941f77")
-		)
-		(instances
-			(project "driver_communications"
-				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -2145,7 +1797,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 58.42 35.56 270)
+		(at 35.56 31.75 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2155,7 +1807,7 @@
 		(dnp no)
 		(uuid "7a50a88a-d58a-4517-a906-f36f1b9fc5c7")
 		(property "Reference" "#FLG01"
-			(at 60.325 35.56 0)
+			(at 33.655 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2166,7 +1818,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 61.468 35.814 90)
+			(at 32.512 31.496 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2177,7 +1829,7 @@
 			)
 		)
 		(property "Footprint" "DTF136P"
-			(at 58.42 35.56 0)
+			(at 35.56 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2188,7 +1840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 35.56 0)
+			(at 35.56 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2199,7 +1851,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 58.42 35.56 0)
+			(at 35.56 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2336,6 +1988,88 @@
 		)
 	)
 	(symbol
+		(lib_id "DTF13-6P:AT04-2P_Vertical")
+		(at 46.99 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fdd00b4-9703-48a3-a5ef-f35f9f97041a")
+		(property "Reference" "J7"
+			(at 53.34 33.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AT04-2P-BM04"
+			(at 53.34 35.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EVC Standard CAN Connector:AT04-2P_Vertical"
+			(at 46.99 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c8ec208-0d9a-4fa8-bf3b-7c9366ff74b8")
+		)
+		(pin "2"
+			(uuid "05f58450-b28c-4607-9a38-b371ef061631")
+		)
+		(instances
+			(project "driver_communications"
+				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 44.45 69.85 0)
 		(unit 1)
@@ -2408,6 +2142,83 @@
 			(project "driver_communications"
 				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 38.1 31.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef2c0cad-55b4-4502-b5dd-11410fbf67a9")
+		(property "Reference" "#PWR052"
+			(at 38.1 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 37.846 27.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "DTF136P"
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 38.1 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a57eba7c-204a-41fa-912d-d55962da36da")
+		)
+		(instances
+			(project "driver_communications"
+				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -2575,84 +2386,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 24.13 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb56cbbe-449f-4d8b-9663-da02eb3ec70d")
-		(property "Reference" "#PWR033"
-			(at 24.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 24.13 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 24.13 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 24.13 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 24.13 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0c29145-fb74-4820-8d10-6a73c032de4f")
-		)
-		(instances
-			(project "driver_communications"
-				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
-					(reference "#PWR033")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 50.8 69.85 0)
 		(unit 1)
@@ -2725,83 +2458,6 @@
 			(project "driver_communications"
 				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 55.88 34.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fe8d9726-766e-4e1a-9932-434efe1049bf")
-		(property "Reference" "#PWR032"
-			(at 55.88 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 55.626 30.226 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "DTF136P"
-			(at 55.88 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 55.88 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6c02a16-96a6-4dca-aaa8-8afdeffa5831")
-		)
-		(instances
-			(project "driver_communications"
-				(path "/09266164-7d72-46ef-8a8d-ad508b6c5658/e8d6ddaf-1f99-4264-ba23-a9b05a45a8c2"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
