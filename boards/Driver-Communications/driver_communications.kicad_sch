@@ -3342,7 +3342,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C_SWO" input
+		(pin "SWO" input
 			(at 72.39 38.1 0)
 			(uuid "a18d2774-2bf2-4575-bf54-d56af40d67fe")
 			(effects

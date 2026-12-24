@@ -3754,7 +3754,7 @@
 		)
 		(uuid "bda7bf6a-c51f-4e9d-b39d-cd71abe27021")
 	)
-	(hierarchical_label "I2C_SWO"
+	(hierarchical_label "SWO"
 		(shape input)
 		(at 72.39 88.9 0)
 		(effects
