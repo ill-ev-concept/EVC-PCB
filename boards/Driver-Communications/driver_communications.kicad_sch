@@ -913,10 +913,6 @@
 		(color 0 0 0 0)
 		(uuid "5c83f4cb-af4d-478a-8b68-57476ed0e1da")
 	)
-	(no_connect
-		(at 111.76 38.1)
-		(uuid "1bb64641-f0d3-4573-ad11-c407854a6cef")
-	)
 	(wire
 		(pts
 			(xy 265.43 62.23) (xy 265.43 63.5)
@@ -926,6 +922,16 @@
 			(type default)
 		)
 		(uuid "0550053d-d0a6-42fd-b349-a7fafa69e63f")
+	)
+	(wire
+		(pts
+			(xy 72.39 38.1) (xy 111.76 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11406e69-735e-4d37-a62d-048355370322")
 	)
 	(wire
 		(pts
@@ -3329,6 +3335,16 @@
 		(pin "I2C_SDA" input
 			(at 72.39 58.42 0)
 			(uuid "d4ffbab8-e9c1-48d0-8fa4-c83edd8f662a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_SWO" input
+			(at 72.39 38.1 0)
+			(uuid "a18d2774-2bf2-4575-bf54-d56af40d67fe")
 			(effects
 				(font
 					(size 1.27 1.27)
